@@ -1,0 +1,1954 @@
+<!doctype html>
+<html data-static-demo="https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/aimenkhan007/ember-oak/main/blueprint.json" lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14110F">
+<link rel="icon" href="/ember-oak/wp-content/themes/ember-oak/assets/img/favicon.svg" type="image/svg+xml">
+<script>document.documentElement.classList.add('js');document.addEventListener('DOMContentLoaded',function(){document.body.classList.remove('no-js')});</script>
+<title>Order pickup · Ember &amp; Oak</title>
+<meta name='robots' content='max-image-preview:large' />
+<link rel="preload" href="/ember-oak/wp-content/themes/ember-oak/assets/fonts/dm-serif-display-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/ember-oak/wp-content/themes/ember-oak/assets/fonts/manrope-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="description" content="Order Ember &amp; Oak for pickup: choose dishes, spice level and add-ons, pick a 15-minute slot and pay at pickup (demo only).">
+<meta property="og:site_name" content="Ember &amp; Oak (demo)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Order pickup · Ember &amp; Oak">
+<meta property="og:description" content="Order Ember &amp; Oak for pickup: choose dishes, spice level and add-ons, pick a 15-minute slot and pay at pickup (demo only).">
+<meta property="og:url" content="https://aimenkhan007.github.io/ember-oak/order/">
+<meta property="og:image" content="https://aimenkhan007.github.io/ember-oak/wp-content/themes/ember-oak/assets/img/og-default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ember &amp; Oak, demo restaurant, fictional brand">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Order pickup · Ember &amp; Oak">
+<meta name="twitter:description" content="Order Ember &amp; Oak for pickup: choose dishes, spice level and add-ons, pick a 15-minute slot and pay at pickup (demo only).">
+<meta name="twitter:image" content="https://aimenkhan007.github.io/ember-oak/wp-content/themes/ember-oak/assets/img/og-default.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"/ember-oak/"},{"@type":"ListItem","position":2,"name":"Order pickup","item":"/ember-oak/order/"}]}]}</script>
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--charcoal: #14110F;--wp--preset--color--oak: #2A1D14;--wp--preset--color--ember: #E4572E;--wp--preset--color--gold: #D9A441;--wp--preset--color--cream: #F3E9DC;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 0.875rem;--wp--preset--font-size--medium: clamp(1rem, 1rem + ((1vw - 0.2rem) * 0.217), 1.125rem);--wp--preset--font-size--large: clamp(1.25rem, 1.25rem + ((1vw - 0.2rem) * 0.87), 1.75rem);--wp--preset--font-size--x-large: clamp(1.875rem, 1.875rem + ((1vw - 0.2rem) * 1.957), 3rem);--wp--preset--font-size--xx-large: clamp(2.75rem, 2.75rem + ((1vw - 0.2rem) * 5.652), 6rem);--wp--preset--font-family--display: "DM Serif Display", Georgia, "Times New Roman", serif;--wp--preset--font-family--body: Manrope, system-ui, -apple-system, "Segoe UI", sans-serif;--wp--preset--text-shadow--light: 0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3);--wp--preset--text-shadow--strong: 0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5);--wp--preset--spacing--20: clamp(0.5rem, 0.4rem + 0.5vw, 0.75rem);--wp--preset--spacing--30: clamp(0.75rem, 0.6rem + 0.75vw, 1.25rem);--wp--preset--spacing--40: clamp(1.25rem, 1rem + 1.25vw, 2rem);--wp--preset--spacing--50: clamp(2rem, 1.5rem + 2.5vw, 3.5rem);--wp--preset--spacing--60: clamp(3rem, 2rem + 5vw, 6rem);--wp--preset--spacing--70: clamp(4rem, 2.5rem + 7.5vw, 9rem);--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:root { --wp--style--global--content-size: 720px;--wp--style--global--wide-size: 1240px; }:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.wp-site-blocks) > * { margin-block-start: 24px; margin-block-end: 0; }:where(.wp-site-blocks) > :first-child { margin-block-start: 0; }:where(.wp-site-blocks) > :last-child { margin-block-end: 0; }:root { --wp--style--block-gap: 24px; }:root :where(.is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.is-layout-flow) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.is-layout-constrained) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-flex){gap: 24px;}:root :where(.is-layout-grid){gap: 24px;}.is-layout-flow > .alignleft{float: left;margin-left: 0;margin-right: 2em;}.is-layout-flow > .alignright{float: right;margin-left: 2em;margin-right: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-left: 0;margin-right: 2em;}.is-layout-constrained > .alignright{float: right;margin-left: 2em;margin-right: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{background-color: var(--wp--preset--color--charcoal);color: var(--wp--preset--color--cream);font-family: var(--wp--preset--font-family--body);font-size: var(--wp--preset--font-size--medium);line-height: 1.65;padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}a:where(:not(.wp-element-button)){color: var(--wp--preset--color--gold);}h1, h2, h3, h4, h5, h6{font-family: var(--wp--preset--font-family--display);font-weight: 400;line-height: 1.08;}:root :where(.wp-element-button, .wp-block-button__link){background-color: var(--wp--preset--color--ember);border-width: 0;color: var(--wp--preset--color--charcoal);font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-charcoal-color{color: var(--wp--preset--color--charcoal) !important;}.has-oak-color{color: var(--wp--preset--color--oak) !important;}.has-ember-color{color: var(--wp--preset--color--ember) !important;}.has-gold-color{color: var(--wp--preset--color--gold) !important;}.has-cream-color{color: var(--wp--preset--color--cream) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-charcoal-background-color{background-color: var(--wp--preset--color--charcoal) !important;}.has-oak-background-color{background-color: var(--wp--preset--color--oak) !important;}.has-ember-background-color{background-color: var(--wp--preset--color--ember) !important;}.has-gold-background-color{background-color: var(--wp--preset--color--gold) !important;}.has-cream-background-color{background-color: var(--wp--preset--color--cream) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-charcoal-border-color{border-color: var(--wp--preset--color--charcoal) !important;}.has-oak-border-color{border-color: var(--wp--preset--color--oak) !important;}.has-ember-border-color{border-color: var(--wp--preset--color--ember) !important;}.has-gold-border-color{border-color: var(--wp--preset--color--gold) !important;}.has-cream-border-color{border-color: var(--wp--preset--color--cream) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-xx-large-font-size{font-size: var(--wp--preset--font-size--xx-large) !important;}.has-display-font-family{font-family: var(--wp--preset--font-family--display) !important;}.has-body-font-family{font-family: var(--wp--preset--font-family--body) !important;}.has-light-text-shadow{text-shadow: var(--wp--preset--text-shadow--light) !important;}.has-strong-text-shadow{text-shadow: var(--wp--preset--text-shadow--strong) !important;}
+:root :where(.wp-block-woocommerce-product-filter-chips-is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.wp-block-woocommerce-product-filter-chips-is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.wp-block-woocommerce-product-filter-chips-is-layout-flow) > *{margin-block-start: 0.5em;margin-block-end: 0;}:root :where(.wp-block-woocommerce-product-filter-chips-is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.wp-block-woocommerce-product-filter-chips-is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.wp-block-woocommerce-product-filter-chips-is-layout-constrained) > *{margin-block-start: 0.5em;margin-block-end: 0;}:root :where(.wp-block-woocommerce-product-filter-chips-is-layout-flex){gap: 0.5em;}:root :where(.wp-block-woocommerce-product-filter-chips-is-layout-grid){gap: 0.5em;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='ember-oak-css' href='/ember-oak/wp-content/themes/ember-oak/dist/main.css?ver=1797594096' media='all' />
+<link rel="canonical" href="https://aimenkhan007.github.io/ember-oak/order/" />
+<link rel='shortlink' href='/ember-oak/?p=68' />
+	<noscript><style>.woocommerce-product-gallery{ opacity: 1 !important; }</style></noscript>
+	<style class="wp-fonts-local">
+@font-face{font-family:"DM Serif Display";font-style:normal;font-weight:400;font-display:swap;src:url('/ember-oak/wp-content/themes/ember-oak/assets/fonts/dm-serif-display-latin-400.woff2') format('woff2');}
+@font-face{font-family:Manrope;font-style:normal;font-weight:200 800;font-display:swap;src:url('/ember-oak/wp-content/themes/ember-oak/assets/fonts/manrope-latin-wght.woff2') format('woff2');}
+</style>
+</head>
+<body class="wp-singular page-template-default page page-id-68 wp-embed-responsive wp-theme-ember-oak theme-ember-oak woocommerce-no-js page-slug-order no-js">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="demo-bar" role="note">
+	<strong>Demo restaurant, fictional brand.</strong>
+	<span>No payments, no real bookings, no emails sent.</span>
+</div>
+<header class="site-header" data-header>
+	<div class="site-header__inner container">
+		<a class="brand" href="/ember-oak/" rel="home">
+			<span class="brand__word">Ember</span> <span class="brand__amp" aria-hidden="true">&amp;</span><span class="screen-reader-text">and</span> <span class="brand__word">Oak</span>
+		</a>
+		<nav class="nav-primary" aria-label="Primary">
+			<ul class="nav-list"><li><a href="/ember-oak/menu/">Menu</a></li><li><a href="/ember-oak/order/" aria-current="page">Order pickup</a></li><li><a href="/ember-oak/events/">Events</a></li><li><a href="/ember-oak/gift-cards/">Gift cards</a></li><li><a href="/ember-oak/about/">About</a></li><li><a href="/ember-oak/contact/">Contact</a></li></ul>		</nav>
+		<div class="header-actions">
+			<button class="cart-toggle" type="button" aria-controls="cart-drawer" aria-expanded="false" data-cart-toggle>
+				<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+				<span class="screen-reader-text">Your order, items:</span>
+				<span class="cart-count" data-cart-count>0</span>
+			</button>
+			<a class="btn btn--ember btn--magnetic header-book" href="/ember-oak/reservations/" data-magnetic>Book a table</a>
+			<button class="nav-toggle" type="button" aria-controls="nav-drawer" aria-expanded="false" aria-label="Menu" data-nav-toggle>
+				<span class="nav-toggle__bars" aria-hidden="true"></span>
+				<span class="nav-toggle__label">Menu</span>
+			</button>
+		</div>
+	</div>
+</header>
+
+<dialog class="drawer drawer--nav" id="nav-drawer" aria-label="Site navigation" data-drawer>
+	<div class="drawer__head">
+		<span class="drawer__title">Navigate</span>
+		<button class="drawer__close" type="button" data-drawer-close><span aria-hidden="true">×</span><span class="screen-reader-text">Close navigation</span></button>
+	</div>
+	<nav aria-label="Mobile">
+		<ul class="drawer-nav"><li><a href="/ember-oak/menu/">Menu</a></li><li><a href="/ember-oak/order/" aria-current="page">Order pickup</a></li><li><a href="/ember-oak/events/">Events</a></li><li><a href="/ember-oak/gift-cards/">Gift cards</a></li><li><a href="/ember-oak/about/">About</a></li><li><a href="/ember-oak/contact/">Contact</a></li></ul>	</nav>
+	<div class="drawer__actions">
+		<a class="btn btn--ember" href="/ember-oak/reservations/">Book a table</a>
+		<a class="btn btn--ghost" href="/ember-oak/order/">Order pickup</a>
+	</div>
+	<dl class="hours hours--compact"><div class="hours__row"><dt>Monday</dt><dd>Closed</dd></div><div class="hours__row"><dt>Tuesday – Thursday</dt><dd>5:00 pm – 10:00 pm</dd></div><div class="hours__row"><dt>Friday</dt><dd>5:00 pm – 11:00 pm</dd></div><div class="hours__row"><dt>Saturday</dt><dd>12:00 pm – 11:00 pm</dd></div><div class="hours__row"><dt>Sunday</dt><dd>12:00 pm – 9:00 pm</dd></div></dl></dialog>
+
+<main id="main" class="site-main" tabindex="-1">
+	<header class="page-hero page-hero--image">
+					<div class="page-hero__media" aria-hidden="true"><img src="/ember-oak/wp-content/themes/ember-oak/assets/img/kitchen-1-960.webp" srcset="/ember-oak/wp-content/themes/ember-oak/assets/img/kitchen-1-480.webp 480w, /ember-oak/wp-content/themes/ember-oak/assets/img/kitchen-1-960.webp 960w, /ember-oak/wp-content/themes/ember-oak/assets/img/kitchen-1-1280.webp 1280w" sizes="100vw" width="960" height="640" alt="" decoding="async" fetchpriority="high"></div>
+				<div class="page-hero__inner container">
+			<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/ember-oak/">Home</a></li><li><span aria-current="page">Order pickup</span></li></ol></nav>			<h1 class="page-hero__title">Order pickup</h1>
+							<p class="page-hero__lead">Pick your dishes, choose spice and add-ons, then a 15-minute pickup slot. Pay when you collect.</p>
+					</div>
+	</header>
+	<div class="container section menu-page" data-menu>
+		<ul class="order-facts">
+		<li><strong>Pickup only</strong> 14 Cinder Row</li>
+		<li><strong>Next slot</strong> Today, Dec 18 · 5:00 pm</li>
+		<li><strong>Pay at pickup</strong> Demo only, no payment taken</li>
+	</ul>
+	<div class="menu-toolbar" data-menu-toolbar>
+	<div class="course-tabs" role="tablist" aria-label="Courses" data-course-tabs>
+		<button class="course-tab" type="button" role="tab" id="tab-all" aria-selected="true" aria-controls="menu-panel" data-course="all">All</button>
+					<button class="course-tab" type="button" role="tab" id="tab-starters" aria-selected="false" aria-controls="menu-panel" tabindex="-1" data-course="starters">Starters</button>
+					<button class="course-tab" type="button" role="tab" id="tab-mains" aria-selected="false" aria-controls="menu-panel" tabindex="-1" data-course="mains">Mains</button>
+					<button class="course-tab" type="button" role="tab" id="tab-sides" aria-selected="false" aria-controls="menu-panel" tabindex="-1" data-course="sides">Sides</button>
+					<button class="course-tab" type="button" role="tab" id="tab-desserts" aria-selected="false" aria-controls="menu-panel" tabindex="-1" data-course="desserts">Desserts</button>
+					<button class="course-tab" type="button" role="tab" id="tab-drinks" aria-selected="false" aria-controls="menu-panel" tabindex="-1" data-course="drinks">Drinks</button>
+			</div>
+	<fieldset class="diet-filters">
+		<legend class="diet-filters__legend">Dietary filters</legend>
+					<label class="chip">
+				<input type="checkbox" value="vegetarian" data-diet-filter>
+				<span>Vegetarian</span>
+			</label>
+					<label class="chip">
+				<input type="checkbox" value="vegan" data-diet-filter>
+				<span>Vegan</span>
+			</label>
+					<label class="chip">
+				<input type="checkbox" value="gluten-free" data-diet-filter>
+				<span>Gluten-free</span>
+			</label>
+					<label class="chip">
+				<input type="checkbox" value="spicy" data-diet-filter>
+				<span>Spicy</span>
+			</label>
+				<button class="link-btn" type="button" data-filters-clear hidden>Clear filters</button>
+	</fieldset>
+	<p class="menu-count" role="status" aria-live="polite" data-menu-count>
+		Showing all 28 dishes	</p>
+</div>
+	<div id="menu-panel" class="menu-panel" role="tabpanel" aria-labelledby="tab-all" tabindex="-1" data-menu-panel>
+					<section class="menu-section" id="starters" data-course-section="starters" aria-labelledby="h-starters">
+			<h2 class="menu-section__title" id="h-starters">Starters</h2>
+			<div class="dish-grid">
+									<article class="dish-card" data-dish data-dish-id="10" data-course="starters" data-diet="vegetarian gluten-free">
+	<div class="dish-card__media">
+		<img src="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-burrata-640.webp" srcset="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-burrata-400.webp 400w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-burrata-640.webp 640w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-burrata-800.webp 800w" sizes="(min-width: 1100px) 360px, (min-width: 640px) 45vw, 92vw" width="640" height="640" alt="" loading="lazy" decoding="async">			</div>
+	<div class="dish-card__body">
+		<div class="dish-card__head">
+			<h3 class="dish-card__title">
+				<a href="/ember-oak/dish/burrata-fire-blistered-tomatoes/" data-dish-open aria-haspopup="dialog">Burrata &#038; Fire-Blistered Tomatoes</a>
+			</h3>
+			<p class="dish-card__price">$14</p>
+		</div>
+					<ul class="tags tags--small" aria-label="Dietary">
+									<li class="tag tag--vegetarian">Vegetarian</li>
+									<li class="tag tag--gluten-free">Gluten-free</li>
+							</ul>
+				<p class="dish-card__story">Heirloom tomatoes blistered in the oven mouth for ninety seconds, then laid under cool, creamy burrata.</p>
+		<div class="dish-card__reveal">
+			<p><span class="dish-card__reveal-label">Ingredients:</span> burrata, heirloom tomatoes, basil oil, flaky salt, aged balsamic</p>
+		</div>
+					<div class="dish-card__actions">
+				<button class="btn btn--small btn--ember" type="button" data-add-to-order data-product="11" data-has-modifiers="0">
+					Add to order<span class="screen-reader-text">: Burrata &#038; Fire-Blistered Tomatoes</span>
+				</button>
+			</div>
+			</div>
+	<template data-dish-detail><div class="dish-detail">
+	<p class="dish-detail__course">Starters</p>
+	<h2 class="dish-detail__title" id="dish-10-title">Burrata &#038; Fire-Blistered Tomatoes</h2>
+	<p class="dish-detail__price">$14 </p>
+			<ul class="tags" aria-label="Dietary">
+							<li class="tag tag--vegetarian">Vegetarian</li>
+							<li class="tag tag--gluten-free">Gluten-free</li>
+					</ul>
+		<p class="dish-detail__story">Heirloom tomatoes blistered in the oven mouth for ninety seconds, then laid under cool, creamy burrata.</p>
+	<h3 class="dish-detail__sub">Ingredients</h3>
+	<p class="dish-detail__ingredients">burrata, heirloom tomatoes, basil oil, flaky salt, aged balsamic</p>
+
+			<form class="dish-form" method="post" action="/ember-oak/dish/burrata-fire-blistered-tomatoes/" data-add-form data-base-price="14">
+			<input type="hidden" name="add-to-cart" value="11">
+			<input type="hidden" name="product_id" value="11">
+									<div class="dish-form__row">
+				<label class="qty">
+					<span class="qty__label">Quantity</span>
+					<input class="input input--qty" type="number" name="quantity" value="1" min="1" max="20" inputmode="numeric">
+				</label>
+				<button class="btn btn--ember" type="submit" data-add-submit>
+					Add to order · <span data-form-total>$14</span>
+				</button>
+			</div>
+			<p class="dish-form__status" role="status" aria-live="polite" data-form-status></p>
+		</form>
+	</div>
+</template>
+</article>
+									<article class="dish-card" data-dish data-dish-id="12" data-course="starters" data-diet="gluten-free">
+	<div class="dish-card__media">
+		<img src="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-octopus-640.webp" srcset="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-octopus-400.webp 400w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-octopus-640.webp 640w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-octopus-800.webp 800w" sizes="(min-width: 1100px) 360px, (min-width: 640px) 45vw, 92vw" width="640" height="640" alt="" loading="lazy" decoding="async">					<span class="dish-card__badge"><span class="spice" title="Mild heat"><span aria-hidden="true">🌶</span><span class="screen-reader-text">Mild heat</span></span></span>
+			</div>
+	<div class="dish-card__body">
+		<div class="dish-card__head">
+			<h3 class="dish-card__title">
+				<a href="/ember-oak/dish/charred-octopus/" data-dish-open aria-haspopup="dialog">Charred Octopus, Smoked Paprika</a>
+			</h3>
+			<p class="dish-card__price">$18</p>
+		</div>
+					<ul class="tags tags--small" aria-label="Dietary">
+									<li class="tag tag--gluten-free">Gluten-free</li>
+							</ul>
+				<p class="dish-card__story">Braised until tender, then finished hard over oak embers so the tips crisp and curl.</p>
+		<div class="dish-card__reveal">
+			<p><span class="dish-card__reveal-label">Ingredients:</span> octopus, smoked paprika, lemon, roast peppers, crushed potatoes</p>
+		</div>
+					<div class="dish-card__actions">
+				<button class="btn btn--small btn--ember" type="button" data-add-to-order data-product="13" data-has-modifiers="1">
+					Add to order<span class="screen-reader-text">: Charred Octopus, Smoked Paprika</span>
+				</button>
+			</div>
+			</div>
+	<template data-dish-detail><div class="dish-detail">
+	<p class="dish-detail__course">Starters</p>
+	<h2 class="dish-detail__title" id="dish-12-title">Charred Octopus, Smoked Paprika</h2>
+	<p class="dish-detail__price">$18 <span class="spice" title="Mild heat"><span aria-hidden="true">🌶</span><span class="screen-reader-text">Mild heat</span></span></p>
+			<ul class="tags" aria-label="Dietary">
+							<li class="tag tag--gluten-free">Gluten-free</li>
+					</ul>
+		<p class="dish-detail__story">Braised until tender, then finished hard over oak embers so the tips crisp and curl.</p>
+	<h3 class="dish-detail__sub">Ingredients</h3>
+	<p class="dish-detail__ingredients">octopus, smoked paprika, lemon, roast peppers, crushed potatoes</p>
+
+			<form class="dish-form" method="post" action="/ember-oak/dish/charred-octopus/" data-add-form data-base-price="18">
+			<input type="hidden" name="add-to-cart" value="13">
+			<input type="hidden" name="product_id" value="13">
+							<fieldset class="choice-group">
+					<legend>Spice level</legend>
+											<label class="choice">
+							<input type="radio" name="eo_spice" value="mild"  checked='checked'>
+							<span>Mild</span>
+						</label>
+											<label class="choice">
+							<input type="radio" name="eo_spice" value="medium" >
+							<span>Medium</span>
+						</label>
+											<label class="choice">
+							<input type="radio" name="eo_spice" value="hot" >
+							<span>Hot</span>
+						</label>
+									</fieldset>
+									<div class="dish-form__row">
+				<label class="qty">
+					<span class="qty__label">Quantity</span>
+					<input class="input input--qty" type="number" name="quantity" value="1" min="1" max="20" inputmode="numeric">
+				</label>
+				<button class="btn btn--ember" type="submit" data-add-submit>
+					Add to order · <span data-form-total>$18</span>
+				</button>
+			</div>
+			<p class="dish-form__status" role="status" aria-live="polite" data-form-status></p>
+		</form>
+	</div>
+</template>
+</article>
+									<article class="dish-card" data-dish data-dish-id="14" data-course="starters" data-diet="vegan">
+	<div class="dish-card__media">
+		<img src="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-flatbread-640.webp" srcset="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-flatbread-400.webp 400w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-flatbread-640.webp 640w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-flatbread-800.webp 800w" sizes="(min-width: 1100px) 360px, (min-width: 640px) 45vw, 92vw" width="640" height="640" alt="" loading="lazy" decoding="async">			</div>
+	<div class="dish-card__body">
+		<div class="dish-card__head">
+			<h3 class="dish-card__title">
+				<a href="/ember-oak/dish/oak-flatbread-smoked-chickpea-dip/" data-dish-open aria-haspopup="dialog">Oak Flatbread &#038; Smoked Chickpea Dip</a>
+			</h3>
+			<p class="dish-card__price">$11</p>
+		</div>
+					<ul class="tags tags--small" aria-label="Dietary">
+									<li class="tag tag--vegan">Vegan</li>
+							</ul>
+				<p class="dish-card__story">Dough slapped onto the oven floor and pulled out puffed and spotted, with a chickpea dip smoked over cherry wood.</p>
+		<div class="dish-card__reveal">
+			<p><span class="dish-card__reveal-label">Ingredients:</span> flatbread, chickpeas, tahini, smoked garlic, olive oil, sumac</p>
+		</div>
+					<div class="dish-card__actions">
+				<button class="btn btn--small btn--ember" type="button" data-add-to-order data-product="15" data-has-modifiers="0">
+					Add to order<span class="screen-reader-text">: Oak Flatbread &#038; Smoked Chickpea Dip</span>
+				</button>
+			</div>
+			</div>
+	<template data-dish-detail><div class="dish-detail">
+	<p class="dish-detail__course">Starters</p>
+	<h2 class="dish-detail__title" id="dish-14-title">Oak Flatbread &#038; Smoked Chickpea Dip</h2>
+	<p class="dish-detail__price">$11 </p>
+			<ul class="tags" aria-label="Dietary">
+							<li class="tag tag--vegan">Vegan</li>
+					</ul>
+		<p class="dish-detail__story">Dough slapped onto the oven floor and pulled out puffed and spotted, with a chickpea dip smoked over cherry wood.</p>
+	<h3 class="dish-detail__sub">Ingredients</h3>
+	<p class="dish-detail__ingredients">flatbread, chickpeas, tahini, smoked garlic, olive oil, sumac</p>
+
+			<form class="dish-form" method="post" action="/ember-oak/dish/oak-flatbread-smoked-chickpea-dip/" data-add-form data-base-price="11">
+			<input type="hidden" name="add-to-cart" value="15">
+			<input type="hidden" name="product_id" value="15">
+									<div class="dish-form__row">
+				<label class="qty">
+					<span class="qty__label">Quantity</span>
+					<input class="input input--qty" type="number" name="quantity" value="1" min="1" max="20" inputmode="numeric">
+				</label>
+				<button class="btn btn--ember" type="submit" data-add-submit>
+					Add to order · <span data-form-total>$11</span>
+				</button>
+			</div>
+			<p class="dish-form__status" role="status" aria-live="polite" data-form-status></p>
+		</form>
+	</div>
+</template>
+</article>
+									<article class="dish-card" data-dish data-dish-id="16" data-course="starters" data-diet="vegan gluten-free">
+	<div class="dish-card__media">
+		<img src="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-cauliflower-640.webp" srcset="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-cauliflower-400.webp 400w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-cauliflower-640.webp 640w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-cauliflower-800.webp 800w" sizes="(min-width: 1100px) 360px, (min-width: 640px) 45vw, 92vw" width="640" height="640" alt="" loading="lazy" decoding="async">			</div>
+	<div class="dish-card__body">
+		<div class="dish-card__head">
+			<h3 class="dish-card__title">
+				<a href="/ember-oak/dish/ember-charred-vegetables/" data-dish-open aria-haspopup="dialog">Ember-Charred Vegetables</a>
+			</h3>
+			<p class="dish-card__price">$12</p>
+		</div>
+					<ul class="tags tags--small" aria-label="Dietary">
+									<li class="tag tag--vegan">Vegan</li>
+									<li class="tag tag--gluten-free">Gluten-free</li>
+							</ul>
+				<p class="dish-card__story">Cauliflower, peppers and onions roasted straight on the coals, dressed while they are still hissing.</p>
+		<div class="dish-card__reveal">
+			<p><span class="dish-card__reveal-label">Ingredients:</span> cauliflower, sweet peppers, red onion, green chilli, herb dressing</p>
+		</div>
+					<div class="dish-card__actions">
+				<button class="btn btn--small btn--ember" type="button" data-add-to-order data-product="17" data-has-modifiers="0">
+					Add to order<span class="screen-reader-text">: Ember-Charred Vegetables</span>
+				</button>
+			</div>
+			</div>
+	<template data-dish-detail><div class="dish-detail">
+	<p class="dish-detail__course">Starters</p>
+	<h2 class="dish-detail__title" id="dish-16-title">Ember-Charred Vegetables</h2>
+	<p class="dish-detail__price">$12 </p>
+			<ul class="tags" aria-label="Dietary">
+							<li class="tag tag--vegan">Vegan</li>
+							<li class="tag tag--gluten-free">Gluten-free</li>
+					</ul>
+		<p class="dish-detail__story">Cauliflower, peppers and onions roasted straight on the coals, dressed while they are still hissing.</p>
+	<h3 class="dish-detail__sub">Ingredients</h3>
+	<p class="dish-detail__ingredients">cauliflower, sweet peppers, red onion, green chilli, herb dressing</p>
+
+			<form class="dish-form" method="post" action="/ember-oak/dish/ember-charred-vegetables/" data-add-form data-base-price="12">
+			<input type="hidden" name="add-to-cart" value="17">
+			<input type="hidden" name="product_id" value="17">
+									<div class="dish-form__row">
+				<label class="qty">
+					<span class="qty__label">Quantity</span>
+					<input class="input input--qty" type="number" name="quantity" value="1" min="1" max="20" inputmode="numeric">
+				</label>
+				<button class="btn btn--ember" type="submit" data-add-submit>
+					Add to order · <span data-form-total>$12</span>
+				</button>
+			</div>
+			<p class="dish-form__status" role="status" aria-live="polite" data-form-status></p>
+		</form>
+	</div>
+</template>
+</article>
+									<article class="dish-card" data-dish data-dish-id="18" data-course="starters" data-diet="gluten-free spicy">
+	<div class="dish-card__media">
+		<img src="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-prawns-640.webp" srcset="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-prawns-400.webp 400w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-prawns-640.webp 640w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-prawns-800.webp 800w" sizes="(min-width: 1100px) 360px, (min-width: 640px) 45vw, 92vw" width="640" height="640" alt="" loading="lazy" decoding="async">					<span class="dish-card__badge"><span class="spice" title="Medium heat"><span aria-hidden="true">🌶🌶</span><span class="screen-reader-text">Medium heat</span></span></span>
+			</div>
+	<div class="dish-card__body">
+		<div class="dish-card__head">
+			<h3 class="dish-card__title">
+				<a href="/ember-oak/dish/flame-grilled-chilli-prawns/" data-dish-open aria-haspopup="dialog">Flame-Grilled Chilli Prawns</a>
+			</h3>
+			<p class="dish-card__price">$17</p>
+		</div>
+					<ul class="tags tags--small" aria-label="Dietary">
+									<li class="tag tag--gluten-free">Gluten-free</li>
+									<li class="tag tag--spicy">Spicy</li>
+							</ul>
+				<p class="dish-card__story">Shell-on prawns brushed with chilli butter and grilled fast over the hottest part of the fire.</p>
+		<div class="dish-card__reveal">
+			<p><span class="dish-card__reveal-label">Ingredients:</span> king prawns, chilli butter, garlic, lime, coriander</p>
+		</div>
+					<div class="dish-card__actions">
+				<button class="btn btn--small btn--ember" type="button" data-add-to-order data-product="19" data-has-modifiers="1">
+					Add to order<span class="screen-reader-text">: Flame-Grilled Chilli Prawns</span>
+				</button>
+			</div>
+			</div>
+	<template data-dish-detail><div class="dish-detail">
+	<p class="dish-detail__course">Starters</p>
+	<h2 class="dish-detail__title" id="dish-18-title">Flame-Grilled Chilli Prawns</h2>
+	<p class="dish-detail__price">$17 <span class="spice" title="Medium heat"><span aria-hidden="true">🌶🌶</span><span class="screen-reader-text">Medium heat</span></span></p>
+			<ul class="tags" aria-label="Dietary">
+							<li class="tag tag--gluten-free">Gluten-free</li>
+							<li class="tag tag--spicy">Spicy</li>
+					</ul>
+		<p class="dish-detail__story">Shell-on prawns brushed with chilli butter and grilled fast over the hottest part of the fire.</p>
+	<h3 class="dish-detail__sub">Ingredients</h3>
+	<p class="dish-detail__ingredients">king prawns, chilli butter, garlic, lime, coriander</p>
+
+			<form class="dish-form" method="post" action="/ember-oak/dish/flame-grilled-chilli-prawns/" data-add-form data-base-price="17">
+			<input type="hidden" name="add-to-cart" value="19">
+			<input type="hidden" name="product_id" value="19">
+							<fieldset class="choice-group">
+					<legend>Spice level</legend>
+											<label class="choice">
+							<input type="radio" name="eo_spice" value="mild" >
+							<span>Mild</span>
+						</label>
+											<label class="choice">
+							<input type="radio" name="eo_spice" value="medium"  checked='checked'>
+							<span>Medium</span>
+						</label>
+											<label class="choice">
+							<input type="radio" name="eo_spice" value="hot" >
+							<span>Hot</span>
+						</label>
+									</fieldset>
+									<div class="dish-form__row">
+				<label class="qty">
+					<span class="qty__label">Quantity</span>
+					<input class="input input--qty" type="number" name="quantity" value="1" min="1" max="20" inputmode="numeric">
+				</label>
+				<button class="btn btn--ember" type="submit" data-add-submit>
+					Add to order · <span data-form-total>$17</span>
+				</button>
+			</div>
+			<p class="dish-form__status" role="status" aria-live="polite" data-form-status></p>
+		</form>
+	</div>
+</template>
+</article>
+									<article class="dish-card" data-dish data-dish-id="20" data-course="starters" data-diet="vegan">
+	<div class="dish-card__media">
+		<img src="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-bruschetta-640.webp" srcset="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-bruschetta-400.webp 400w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-bruschetta-640.webp 640w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-bruschetta-800.webp 800w" sizes="(min-width: 1100px) 360px, (min-width: 640px) 45vw, 92vw" width="640" height="640" alt="" loading="lazy" decoding="async">			</div>
+	<div class="dish-card__body">
+		<div class="dish-card__head">
+			<h3 class="dish-card__title">
+				<a href="/ember-oak/dish/wood-oven-bruschetta/" data-dish-open aria-haspopup="dialog">Wood-Oven Bruschetta</a>
+			</h3>
+			<p class="dish-card__price">$10</p>
+		</div>
+					<ul class="tags tags--small" aria-label="Dietary">
+									<li class="tag tag--vegan">Vegan</li>
+							</ul>
+				<p class="dish-card__story">Thick sourdough toasted in the oven, rubbed with garlic and piled with chopped tomatoes.</p>
+		<div class="dish-card__reveal">
+			<p><span class="dish-card__reveal-label">Ingredients:</span> sourdough, tomatoes, garlic, basil, olive oil</p>
+		</div>
+					<div class="dish-card__actions">
+				<button class="btn btn--small btn--ember" type="button" data-add-to-order data-product="21" data-has-modifiers="0">
+					Add to order<span class="screen-reader-text">: Wood-Oven Bruschetta</span>
+				</button>
+			</div>
+			</div>
+	<template data-dish-detail><div class="dish-detail">
+	<p class="dish-detail__course">Starters</p>
+	<h2 class="dish-detail__title" id="dish-20-title">Wood-Oven Bruschetta</h2>
+	<p class="dish-detail__price">$10 </p>
+			<ul class="tags" aria-label="Dietary">
+							<li class="tag tag--vegan">Vegan</li>
+					</ul>
+		<p class="dish-detail__story">Thick sourdough toasted in the oven, rubbed with garlic and piled with chopped tomatoes.</p>
+	<h3 class="dish-detail__sub">Ingredients</h3>
+	<p class="dish-detail__ingredients">sourdough, tomatoes, garlic, basil, olive oil</p>
+
+			<form class="dish-form" method="post" action="/ember-oak/dish/wood-oven-bruschetta/" data-add-form data-base-price="10">
+			<input type="hidden" name="add-to-cart" value="21">
+			<input type="hidden" name="product_id" value="21">
+									<div class="dish-form__row">
+				<label class="qty">
+					<span class="qty__label">Quantity</span>
+					<input class="input input--qty" type="number" name="quantity" value="1" min="1" max="20" inputmode="numeric">
+				</label>
+				<button class="btn btn--ember" type="submit" data-add-submit>
+					Add to order · <span data-form-total>$10</span>
+				</button>
+			</div>
+			<p class="dish-form__status" role="status" aria-live="polite" data-form-status></p>
+		</form>
+	</div>
+</template>
+</article>
+							</div>
+		</section>
+					<section class="menu-section" id="mains" data-course-section="mains" aria-labelledby="h-mains">
+			<h2 class="menu-section__title" id="h-mains">Mains</h2>
+			<div class="dish-grid">
+									<article class="dish-card" data-dish data-dish-id="22" data-course="mains" data-diet="gluten-free">
+	<div class="dish-card__media">
+		<img src="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-ribeye-640.webp" srcset="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-ribeye-400.webp 400w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-ribeye-640.webp 640w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-ribeye-800.webp 800w" sizes="(min-width: 1100px) 360px, (min-width: 640px) 45vw, 92vw" width="640" height="640" alt="" loading="lazy" decoding="async">			</div>
+	<div class="dish-card__body">
+		<div class="dish-card__head">
+			<h3 class="dish-card__title">
+				<a href="/ember-oak/dish/oak-grilled-ribeye/" data-dish-open aria-haspopup="dialog">Oak-Grilled Ribeye, Sliced</a>
+			</h3>
+			<p class="dish-card__price">$38</p>
+		</div>
+					<ul class="tags tags--small" aria-label="Dietary">
+									<li class="tag tag--gluten-free">Gluten-free</li>
+							</ul>
+				<p class="dish-card__story">A thick ribeye grilled over split oak, rested, sliced and served with green beans and its own juices.</p>
+		<div class="dish-card__reveal">
+			<p><span class="dish-card__reveal-label">Ingredients:</span> ribeye steak, oak smoke, green beans, beef jus, sea salt</p>
+		</div>
+					<div class="dish-card__actions">
+				<button class="btn btn--small btn--ember" type="button" data-add-to-order data-product="23" data-has-modifiers="1">
+					Add to order<span class="screen-reader-text">: Oak-Grilled Ribeye, Sliced</span>
+				</button>
+			</div>
+			</div>
+	<template data-dish-detail><div class="dish-detail">
+	<p class="dish-detail__course">Mains</p>
+	<h2 class="dish-detail__title" id="dish-22-title">Oak-Grilled Ribeye, Sliced</h2>
+	<p class="dish-detail__price">$38 </p>
+			<ul class="tags" aria-label="Dietary">
+							<li class="tag tag--gluten-free">Gluten-free</li>
+					</ul>
+		<p class="dish-detail__story">A thick ribeye grilled over split oak, rested, sliced and served with green beans and its own juices.</p>
+	<h3 class="dish-detail__sub">Ingredients</h3>
+	<p class="dish-detail__ingredients">ribeye steak, oak smoke, green beans, beef jus, sea salt</p>
+
+			<form class="dish-form" method="post" action="/ember-oak/dish/oak-grilled-ribeye/" data-add-form data-base-price="38">
+			<input type="hidden" name="add-to-cart" value="23">
+			<input type="hidden" name="product_id" value="23">
+										<fieldset class="choice-group">
+					<legend>Add-ons</legend>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="potatoes" data-price="5">
+							<span>Add rosemary crisp potatoes <span class="choice__price">+$5</span></span>
+						</label>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="greens" data-price="5">
+							<span>Add charred greens <span class="choice__price">+$5</span></span>
+						</label>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="sauce" data-price="1.5">
+							<span>Extra ember chilli sauce <span class="choice__price">+$1.50</span></span>
+						</label>
+									</fieldset>
+						<div class="dish-form__row">
+				<label class="qty">
+					<span class="qty__label">Quantity</span>
+					<input class="input input--qty" type="number" name="quantity" value="1" min="1" max="20" inputmode="numeric">
+				</label>
+				<button class="btn btn--ember" type="submit" data-add-submit>
+					Add to order · <span data-form-total>$38</span>
+				</button>
+			</div>
+			<p class="dish-form__status" role="status" aria-live="polite" data-form-status></p>
+		</form>
+	</div>
+</template>
+</article>
+									<article class="dish-card" data-dish data-dish-id="24" data-course="mains" data-diet="vegetarian">
+	<div class="dish-card__media">
+		<img src="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-margherita-640.webp" srcset="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-margherita-400.webp 400w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-margherita-640.webp 640w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-margherita-800.webp 800w" sizes="(min-width: 1100px) 360px, (min-width: 640px) 45vw, 92vw" width="640" height="640" alt="" loading="lazy" decoding="async">			</div>
+	<div class="dish-card__body">
+		<div class="dish-card__head">
+			<h3 class="dish-card__title">
+				<a href="/ember-oak/dish/wood-fired-margherita/" data-dish-open aria-haspopup="dialog">Wood-Fired Margherita</a>
+			</h3>
+			<p class="dish-card__price">$17</p>
+		</div>
+					<ul class="tags tags--small" aria-label="Dietary">
+									<li class="tag tag--vegetarian">Vegetarian</li>
+							</ul>
+				<p class="dish-card__story">Seventy-two hour dough, crushed tomatoes and fior di latte, baked in ninety seconds at full heat.</p>
+		<div class="dish-card__reveal">
+			<p><span class="dish-card__reveal-label">Ingredients:</span> pizza dough, crushed tomatoes, fior di latte, basil, olive oil</p>
+		</div>
+					<div class="dish-card__actions">
+				<button class="btn btn--small btn--ember" type="button" data-add-to-order data-product="25" data-has-modifiers="1">
+					Add to order<span class="screen-reader-text">: Wood-Fired Margherita</span>
+				</button>
+			</div>
+			</div>
+	<template data-dish-detail><div class="dish-detail">
+	<p class="dish-detail__course">Mains</p>
+	<h2 class="dish-detail__title" id="dish-24-title">Wood-Fired Margherita</h2>
+	<p class="dish-detail__price">$17 </p>
+			<ul class="tags" aria-label="Dietary">
+							<li class="tag tag--vegetarian">Vegetarian</li>
+					</ul>
+		<p class="dish-detail__story">Seventy-two hour dough, crushed tomatoes and fior di latte, baked in ninety seconds at full heat.</p>
+	<h3 class="dish-detail__sub">Ingredients</h3>
+	<p class="dish-detail__ingredients">pizza dough, crushed tomatoes, fior di latte, basil, olive oil</p>
+
+			<form class="dish-form" method="post" action="/ember-oak/dish/wood-fired-margherita/" data-add-form data-base-price="17">
+			<input type="hidden" name="add-to-cart" value="25">
+			<input type="hidden" name="product_id" value="25">
+										<fieldset class="choice-group">
+					<legend>Add-ons</legend>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="burrata" data-price="4">
+							<span>Add burrata <span class="choice__price">+$4</span></span>
+						</label>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="nduja" data-price="3">
+							<span>Add spicy nduja <span class="choice__price">+$3</span></span>
+						</label>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="dip" data-price="1.5">
+							<span>Crust dip: smoked garlic <span class="choice__price">+$1.50</span></span>
+						</label>
+									</fieldset>
+						<div class="dish-form__row">
+				<label class="qty">
+					<span class="qty__label">Quantity</span>
+					<input class="input input--qty" type="number" name="quantity" value="1" min="1" max="20" inputmode="numeric">
+				</label>
+				<button class="btn btn--ember" type="submit" data-add-submit>
+					Add to order · <span data-form-total>$17</span>
+				</button>
+			</div>
+			<p class="dish-form__status" role="status" aria-live="polite" data-form-status></p>
+		</form>
+	</div>
+</template>
+</article>
+									<article class="dish-card" data-dish data-dish-id="26" data-course="mains" data-diet="spicy">
+	<div class="dish-card__media">
+		<img src="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-diavola-640.webp" srcset="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-diavola-400.webp 400w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-diavola-640.webp 640w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-diavola-800.webp 800w" sizes="(min-width: 1100px) 360px, (min-width: 640px) 45vw, 92vw" width="640" height="640" alt="" loading="lazy" decoding="async">					<span class="dish-card__badge"><span class="spice" title="Medium heat"><span aria-hidden="true">🌶🌶</span><span class="screen-reader-text">Medium heat</span></span></span>
+			</div>
+	<div class="dish-card__body">
+		<div class="dish-card__head">
+			<h3 class="dish-card__title">
+				<a href="/ember-oak/dish/ember-diavola/" data-dish-open aria-haspopup="dialog">Ember Diavola</a>
+			</h3>
+			<p class="dish-card__price">$19</p>
+		</div>
+					<ul class="tags tags--small" aria-label="Dietary">
+									<li class="tag tag--spicy">Spicy</li>
+							</ul>
+				<p class="dish-card__story">Spicy salami cups that crisp in the oven, hot honey and a scatter of fresh chilli.</p>
+		<div class="dish-card__reveal">
+			<p><span class="dish-card__reveal-label">Ingredients:</span> pizza dough, tomato, spicy salami, mozzarella, hot honey, chilli</p>
+		</div>
+					<div class="dish-card__actions">
+				<button class="btn btn--small btn--ember" type="button" data-add-to-order data-product="27" data-has-modifiers="1">
+					Add to order<span class="screen-reader-text">: Ember Diavola</span>
+				</button>
+			</div>
+			</div>
+	<template data-dish-detail><div class="dish-detail">
+	<p class="dish-detail__course">Mains</p>
+	<h2 class="dish-detail__title" id="dish-26-title">Ember Diavola</h2>
+	<p class="dish-detail__price">$19 <span class="spice" title="Medium heat"><span aria-hidden="true">🌶🌶</span><span class="screen-reader-text">Medium heat</span></span></p>
+			<ul class="tags" aria-label="Dietary">
+							<li class="tag tag--spicy">Spicy</li>
+					</ul>
+		<p class="dish-detail__story">Spicy salami cups that crisp in the oven, hot honey and a scatter of fresh chilli.</p>
+	<h3 class="dish-detail__sub">Ingredients</h3>
+	<p class="dish-detail__ingredients">pizza dough, tomato, spicy salami, mozzarella, hot honey, chilli</p>
+
+			<form class="dish-form" method="post" action="/ember-oak/dish/ember-diavola/" data-add-form data-base-price="19">
+			<input type="hidden" name="add-to-cart" value="27">
+			<input type="hidden" name="product_id" value="27">
+							<fieldset class="choice-group">
+					<legend>Spice level</legend>
+											<label class="choice">
+							<input type="radio" name="eo_spice" value="mild" >
+							<span>Mild</span>
+						</label>
+											<label class="choice">
+							<input type="radio" name="eo_spice" value="medium"  checked='checked'>
+							<span>Medium</span>
+						</label>
+											<label class="choice">
+							<input type="radio" name="eo_spice" value="hot" >
+							<span>Hot</span>
+						</label>
+									</fieldset>
+										<fieldset class="choice-group">
+					<legend>Add-ons</legend>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="burrata" data-price="4">
+							<span>Add burrata <span class="choice__price">+$4</span></span>
+						</label>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="nduja" data-price="3">
+							<span>Add spicy nduja <span class="choice__price">+$3</span></span>
+						</label>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="dip" data-price="1.5">
+							<span>Crust dip: smoked garlic <span class="choice__price">+$1.50</span></span>
+						</label>
+									</fieldset>
+						<div class="dish-form__row">
+				<label class="qty">
+					<span class="qty__label">Quantity</span>
+					<input class="input input--qty" type="number" name="quantity" value="1" min="1" max="20" inputmode="numeric">
+				</label>
+				<button class="btn btn--ember" type="submit" data-add-submit>
+					Add to order · <span data-form-total>$19</span>
+				</button>
+			</div>
+			<p class="dish-form__status" role="status" aria-live="polite" data-form-status></p>
+		</form>
+	</div>
+</template>
+</article>
+									<article class="dish-card" data-dish data-dish-id="28" data-course="mains" data-diet="gluten-free">
+	<div class="dish-card__media">
+		<img src="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-bream-640.webp" srcset="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-bream-400.webp 400w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-bream-640.webp 640w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-bream-792.webp 792w" sizes="(min-width: 1100px) 360px, (min-width: 640px) 45vw, 92vw" width="640" height="640" alt="" loading="lazy" decoding="async">			</div>
+	<div class="dish-card__body">
+		<div class="dish-card__head">
+			<h3 class="dish-card__title">
+				<a href="/ember-oak/dish/whole-roasted-sea-bream/" data-dish-open aria-haspopup="dialog">Whole Roasted Sea Bream</a>
+			</h3>
+			<p class="dish-card__price">$29</p>
+		</div>
+					<ul class="tags tags--small" aria-label="Dietary">
+									<li class="tag tag--gluten-free">Gluten-free</li>
+							</ul>
+				<p class="dish-card__story">A whole fish scored, stuffed with herbs and lemon and roasted on a cast iron plate in the oven.</p>
+		<div class="dish-card__reveal">
+			<p><span class="dish-card__reveal-label">Ingredients:</span> sea bream, lemon, parsley, red onion, olive oil</p>
+		</div>
+					<div class="dish-card__actions">
+				<button class="btn btn--small btn--ember" type="button" data-add-to-order data-product="29" data-has-modifiers="1">
+					Add to order<span class="screen-reader-text">: Whole Roasted Sea Bream</span>
+				</button>
+			</div>
+			</div>
+	<template data-dish-detail><div class="dish-detail">
+	<p class="dish-detail__course">Mains</p>
+	<h2 class="dish-detail__title" id="dish-28-title">Whole Roasted Sea Bream</h2>
+	<p class="dish-detail__price">$29 </p>
+			<ul class="tags" aria-label="Dietary">
+							<li class="tag tag--gluten-free">Gluten-free</li>
+					</ul>
+		<p class="dish-detail__story">A whole fish scored, stuffed with herbs and lemon and roasted on a cast iron plate in the oven.</p>
+	<h3 class="dish-detail__sub">Ingredients</h3>
+	<p class="dish-detail__ingredients">sea bream, lemon, parsley, red onion, olive oil</p>
+
+			<form class="dish-form" method="post" action="/ember-oak/dish/whole-roasted-sea-bream/" data-add-form data-base-price="29">
+			<input type="hidden" name="add-to-cart" value="29">
+			<input type="hidden" name="product_id" value="29">
+										<fieldset class="choice-group">
+					<legend>Add-ons</legend>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="potatoes" data-price="5">
+							<span>Add rosemary crisp potatoes <span class="choice__price">+$5</span></span>
+						</label>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="greens" data-price="5">
+							<span>Add charred greens <span class="choice__price">+$5</span></span>
+						</label>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="sauce" data-price="1.5">
+							<span>Extra ember chilli sauce <span class="choice__price">+$1.50</span></span>
+						</label>
+									</fieldset>
+						<div class="dish-form__row">
+				<label class="qty">
+					<span class="qty__label">Quantity</span>
+					<input class="input input--qty" type="number" name="quantity" value="1" min="1" max="20" inputmode="numeric">
+				</label>
+				<button class="btn btn--ember" type="submit" data-add-submit>
+					Add to order · <span data-form-total>$29</span>
+				</button>
+			</div>
+			<p class="dish-form__status" role="status" aria-live="polite" data-form-status></p>
+		</form>
+	</div>
+</template>
+</article>
+									<article class="dish-card" data-dish data-dish-id="30" data-course="mains" data-diet="gluten-free">
+	<div class="dish-card__media">
+		<img src="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-lamb-640.webp" srcset="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-lamb-400.webp 400w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-lamb-640.webp 640w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-lamb-720.webp 720w" sizes="(min-width: 1100px) 360px, (min-width: 640px) 45vw, 92vw" width="640" height="640" alt="" loading="lazy" decoding="async">			</div>
+	<div class="dish-card__body">
+		<div class="dish-card__head">
+			<h3 class="dish-card__title">
+				<a href="/ember-oak/dish/lamb-chops-salsa-verde/" data-dish-open aria-haspopup="dialog">Lamb Chops, Salsa Verde</a>
+			</h3>
+			<p class="dish-card__price">$34</p>
+		</div>
+					<ul class="tags tags--small" aria-label="Dietary">
+									<li class="tag tag--gluten-free">Gluten-free</li>
+							</ul>
+				<p class="dish-card__story">Lamb chops charred at the edges and pink inside, with a sharp herb salsa verde and crisp potatoes.</p>
+		<div class="dish-card__reveal">
+			<p><span class="dish-card__reveal-label">Ingredients:</span> lamb chops, salsa verde, capers, potatoes, garden greens</p>
+		</div>
+					<div class="dish-card__actions">
+				<button class="btn btn--small btn--ember" type="button" data-add-to-order data-product="31" data-has-modifiers="1">
+					Add to order<span class="screen-reader-text">: Lamb Chops, Salsa Verde</span>
+				</button>
+			</div>
+			</div>
+	<template data-dish-detail><div class="dish-detail">
+	<p class="dish-detail__course">Mains</p>
+	<h2 class="dish-detail__title" id="dish-30-title">Lamb Chops, Salsa Verde</h2>
+	<p class="dish-detail__price">$34 </p>
+			<ul class="tags" aria-label="Dietary">
+							<li class="tag tag--gluten-free">Gluten-free</li>
+					</ul>
+		<p class="dish-detail__story">Lamb chops charred at the edges and pink inside, with a sharp herb salsa verde and crisp potatoes.</p>
+	<h3 class="dish-detail__sub">Ingredients</h3>
+	<p class="dish-detail__ingredients">lamb chops, salsa verde, capers, potatoes, garden greens</p>
+
+			<form class="dish-form" method="post" action="/ember-oak/dish/lamb-chops-salsa-verde/" data-add-form data-base-price="34">
+			<input type="hidden" name="add-to-cart" value="31">
+			<input type="hidden" name="product_id" value="31">
+										<fieldset class="choice-group">
+					<legend>Add-ons</legend>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="potatoes" data-price="5">
+							<span>Add rosemary crisp potatoes <span class="choice__price">+$5</span></span>
+						</label>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="greens" data-price="5">
+							<span>Add charred greens <span class="choice__price">+$5</span></span>
+						</label>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="sauce" data-price="1.5">
+							<span>Extra ember chilli sauce <span class="choice__price">+$1.50</span></span>
+						</label>
+									</fieldset>
+						<div class="dish-form__row">
+				<label class="qty">
+					<span class="qty__label">Quantity</span>
+					<input class="input input--qty" type="number" name="quantity" value="1" min="1" max="20" inputmode="numeric">
+				</label>
+				<button class="btn btn--ember" type="submit" data-add-submit>
+					Add to order · <span data-form-total>$34</span>
+				</button>
+			</div>
+			<p class="dish-form__status" role="status" aria-live="polite" data-form-status></p>
+		</form>
+	</div>
+</template>
+</article>
+									<article class="dish-card" data-dish data-dish-id="32" data-course="mains" data-diet="vegetarian gluten-free">
+	<div class="dish-card__media">
+		<img src="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-risotto-640.webp" srcset="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-risotto-400.webp 400w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-risotto-640.webp 640w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-risotto-800.webp 800w" sizes="(min-width: 1100px) 360px, (min-width: 640px) 45vw, 92vw" width="640" height="640" alt="" loading="lazy" decoding="async">			</div>
+	<div class="dish-card__body">
+		<div class="dish-card__head">
+			<h3 class="dish-card__title">
+				<a href="/ember-oak/dish/wild-mushroom-risotto/" data-dish-open aria-haspopup="dialog">Wild Mushroom Risotto</a>
+			</h3>
+			<p class="dish-card__price">$22</p>
+		</div>
+					<ul class="tags tags--small" aria-label="Dietary">
+									<li class="tag tag--vegetarian">Vegetarian</li>
+									<li class="tag tag--gluten-free">Gluten-free</li>
+							</ul>
+				<p class="dish-card__story">Mushrooms roasted in the oven embers, folded through slow-stirred rice with aged cheese.</p>
+		<div class="dish-card__reveal">
+			<p><span class="dish-card__reveal-label">Ingredients:</span> carnaroli rice, wild mushrooms, aged hard cheese, thyme, butter</p>
+		</div>
+					<div class="dish-card__actions">
+				<button class="btn btn--small btn--ember" type="button" data-add-to-order data-product="33" data-has-modifiers="0">
+					Add to order<span class="screen-reader-text">: Wild Mushroom Risotto</span>
+				</button>
+			</div>
+			</div>
+	<template data-dish-detail><div class="dish-detail">
+	<p class="dish-detail__course">Mains</p>
+	<h2 class="dish-detail__title" id="dish-32-title">Wild Mushroom Risotto</h2>
+	<p class="dish-detail__price">$22 </p>
+			<ul class="tags" aria-label="Dietary">
+							<li class="tag tag--vegetarian">Vegetarian</li>
+							<li class="tag tag--gluten-free">Gluten-free</li>
+					</ul>
+		<p class="dish-detail__story">Mushrooms roasted in the oven embers, folded through slow-stirred rice with aged cheese.</p>
+	<h3 class="dish-detail__sub">Ingredients</h3>
+	<p class="dish-detail__ingredients">carnaroli rice, wild mushrooms, aged hard cheese, thyme, butter</p>
+
+			<form class="dish-form" method="post" action="/ember-oak/dish/wild-mushroom-risotto/" data-add-form data-base-price="22">
+			<input type="hidden" name="add-to-cart" value="33">
+			<input type="hidden" name="product_id" value="33">
+									<div class="dish-form__row">
+				<label class="qty">
+					<span class="qty__label">Quantity</span>
+					<input class="input input--qty" type="number" name="quantity" value="1" min="1" max="20" inputmode="numeric">
+				</label>
+				<button class="btn btn--ember" type="submit" data-add-submit>
+					Add to order · <span data-form-total>$22</span>
+				</button>
+			</div>
+			<p class="dish-form__status" role="status" aria-live="polite" data-form-status></p>
+		</form>
+	</div>
+</template>
+</article>
+									<article class="dish-card" data-dish data-dish-id="34" data-course="mains" data-diet="gluten-free spicy">
+	<div class="dish-card__media">
+		<img src="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-chicken-640.webp" srcset="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-chicken-400.webp 400w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-chicken-640.webp 640w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-chicken-800.webp 800w" sizes="(min-width: 1100px) 360px, (min-width: 640px) 45vw, 92vw" width="640" height="640" alt="" loading="lazy" decoding="async">					<span class="dish-card__badge"><span class="spice" title="Mild heat"><span aria-hidden="true">🌶</span><span class="screen-reader-text">Mild heat</span></span></span>
+			</div>
+	<div class="dish-card__body">
+		<div class="dish-card__head">
+			<h3 class="dish-card__title">
+				<a href="/ember-oak/dish/fire-roasted-chicken-thighs/" data-dish-open aria-haspopup="dialog">Fire-Roasted Chicken Thighs</a>
+			</h3>
+			<p class="dish-card__price">$24</p>
+		</div>
+					<ul class="tags tags--small" aria-label="Dietary">
+									<li class="tag tag--gluten-free">Gluten-free</li>
+									<li class="tag tag--spicy">Spicy</li>
+							</ul>
+				<p class="dish-card__story">Thighs marinated overnight in yoghurt and spice, then roasted skin-side down until crackling.</p>
+		<div class="dish-card__reveal">
+			<p><span class="dish-card__reveal-label">Ingredients:</span> chicken thighs, yoghurt, smoked chilli, garlic, lemon</p>
+		</div>
+					<div class="dish-card__actions">
+				<button class="btn btn--small btn--ember" type="button" data-add-to-order data-product="35" data-has-modifiers="1">
+					Add to order<span class="screen-reader-text">: Fire-Roasted Chicken Thighs</span>
+				</button>
+			</div>
+			</div>
+	<template data-dish-detail><div class="dish-detail">
+	<p class="dish-detail__course">Mains</p>
+	<h2 class="dish-detail__title" id="dish-34-title">Fire-Roasted Chicken Thighs</h2>
+	<p class="dish-detail__price">$24 <span class="spice" title="Mild heat"><span aria-hidden="true">🌶</span><span class="screen-reader-text">Mild heat</span></span></p>
+			<ul class="tags" aria-label="Dietary">
+							<li class="tag tag--gluten-free">Gluten-free</li>
+							<li class="tag tag--spicy">Spicy</li>
+					</ul>
+		<p class="dish-detail__story">Thighs marinated overnight in yoghurt and spice, then roasted skin-side down until crackling.</p>
+	<h3 class="dish-detail__sub">Ingredients</h3>
+	<p class="dish-detail__ingredients">chicken thighs, yoghurt, smoked chilli, garlic, lemon</p>
+
+			<form class="dish-form" method="post" action="/ember-oak/dish/fire-roasted-chicken-thighs/" data-add-form data-base-price="24">
+			<input type="hidden" name="add-to-cart" value="35">
+			<input type="hidden" name="product_id" value="35">
+							<fieldset class="choice-group">
+					<legend>Spice level</legend>
+											<label class="choice">
+							<input type="radio" name="eo_spice" value="mild"  checked='checked'>
+							<span>Mild</span>
+						</label>
+											<label class="choice">
+							<input type="radio" name="eo_spice" value="medium" >
+							<span>Medium</span>
+						</label>
+											<label class="choice">
+							<input type="radio" name="eo_spice" value="hot" >
+							<span>Hot</span>
+						</label>
+									</fieldset>
+										<fieldset class="choice-group">
+					<legend>Add-ons</legend>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="potatoes" data-price="5">
+							<span>Add rosemary crisp potatoes <span class="choice__price">+$5</span></span>
+						</label>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="greens" data-price="5">
+							<span>Add charred greens <span class="choice__price">+$5</span></span>
+						</label>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="sauce" data-price="1.5">
+							<span>Extra ember chilli sauce <span class="choice__price">+$1.50</span></span>
+						</label>
+									</fieldset>
+						<div class="dish-form__row">
+				<label class="qty">
+					<span class="qty__label">Quantity</span>
+					<input class="input input--qty" type="number" name="quantity" value="1" min="1" max="20" inputmode="numeric">
+				</label>
+				<button class="btn btn--ember" type="submit" data-add-submit>
+					Add to order · <span data-form-total>$24</span>
+				</button>
+			</div>
+			<p class="dish-form__status" role="status" aria-live="polite" data-form-status></p>
+		</form>
+	</div>
+</template>
+</article>
+									<article class="dish-card" data-dish data-dish-id="36" data-course="mains" data-diet="vegan gluten-free spicy">
+	<div class="dish-card__media">
+		<img src="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-aubergine-640.webp" srcset="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-aubergine-400.webp 400w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-aubergine-640.webp 640w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-aubergine-800.webp 800w" sizes="(min-width: 1100px) 360px, (min-width: 640px) 45vw, 92vw" width="640" height="640" alt="" loading="lazy" decoding="async">					<span class="dish-card__badge"><span class="spice" title="Mild heat"><span aria-hidden="true">🌶</span><span class="screen-reader-text">Mild heat</span></span></span>
+			</div>
+	<div class="dish-card__body">
+		<div class="dish-card__head">
+			<h3 class="dish-card__title">
+				<a href="/ember-oak/dish/coal-roasted-aubergine/" data-dish-open aria-haspopup="dialog">Coal-Roasted Aubergine</a>
+			</h3>
+			<p class="dish-card__price">$19</p>
+		</div>
+					<ul class="tags tags--small" aria-label="Dietary">
+									<li class="tag tag--vegan">Vegan</li>
+									<li class="tag tag--gluten-free">Gluten-free</li>
+									<li class="tag tag--spicy">Spicy</li>
+							</ul>
+				<p class="dish-card__story">A whole aubergine buried in the coals until the skin blackens and the inside turns silky.</p>
+		<div class="dish-card__reveal">
+			<p><span class="dish-card__reveal-label">Ingredients:</span> aubergine, tahini, pomegranate, chilli oil, mint</p>
+		</div>
+					<div class="dish-card__actions">
+				<button class="btn btn--small btn--ember" type="button" data-add-to-order data-product="37" data-has-modifiers="1">
+					Add to order<span class="screen-reader-text">: Coal-Roasted Aubergine</span>
+				</button>
+			</div>
+			</div>
+	<template data-dish-detail><div class="dish-detail">
+	<p class="dish-detail__course">Mains</p>
+	<h2 class="dish-detail__title" id="dish-36-title">Coal-Roasted Aubergine</h2>
+	<p class="dish-detail__price">$19 <span class="spice" title="Mild heat"><span aria-hidden="true">🌶</span><span class="screen-reader-text">Mild heat</span></span></p>
+			<ul class="tags" aria-label="Dietary">
+							<li class="tag tag--vegan">Vegan</li>
+							<li class="tag tag--gluten-free">Gluten-free</li>
+							<li class="tag tag--spicy">Spicy</li>
+					</ul>
+		<p class="dish-detail__story">A whole aubergine buried in the coals until the skin blackens and the inside turns silky.</p>
+	<h3 class="dish-detail__sub">Ingredients</h3>
+	<p class="dish-detail__ingredients">aubergine, tahini, pomegranate, chilli oil, mint</p>
+
+			<form class="dish-form" method="post" action="/ember-oak/dish/coal-roasted-aubergine/" data-add-form data-base-price="19">
+			<input type="hidden" name="add-to-cart" value="37">
+			<input type="hidden" name="product_id" value="37">
+							<fieldset class="choice-group">
+					<legend>Spice level</legend>
+											<label class="choice">
+							<input type="radio" name="eo_spice" value="mild"  checked='checked'>
+							<span>Mild</span>
+						</label>
+											<label class="choice">
+							<input type="radio" name="eo_spice" value="medium" >
+							<span>Medium</span>
+						</label>
+											<label class="choice">
+							<input type="radio" name="eo_spice" value="hot" >
+							<span>Hot</span>
+						</label>
+									</fieldset>
+										<fieldset class="choice-group">
+					<legend>Add-ons</legend>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="potatoes" data-price="5">
+							<span>Add rosemary crisp potatoes <span class="choice__price">+$5</span></span>
+						</label>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="greens" data-price="5">
+							<span>Add charred greens <span class="choice__price">+$5</span></span>
+						</label>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="sauce" data-price="1.5">
+							<span>Extra ember chilli sauce <span class="choice__price">+$1.50</span></span>
+						</label>
+									</fieldset>
+						<div class="dish-form__row">
+				<label class="qty">
+					<span class="qty__label">Quantity</span>
+					<input class="input input--qty" type="number" name="quantity" value="1" min="1" max="20" inputmode="numeric">
+				</label>
+				<button class="btn btn--ember" type="submit" data-add-submit>
+					Add to order · <span data-form-total>$19</span>
+				</button>
+			</div>
+			<p class="dish-form__status" role="status" aria-live="polite" data-form-status></p>
+		</form>
+	</div>
+</template>
+</article>
+									<article class="dish-card" data-dish data-dish-id="38" data-course="mains" data-diet="gluten-free">
+	<div class="dish-card__media">
+		<img src="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-ribs-640.webp" srcset="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-ribs-400.webp 400w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-ribs-640.webp 640w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-ribs-800.webp 800w" sizes="(min-width: 1100px) 360px, (min-width: 640px) 45vw, 92vw" width="640" height="640" alt="" loading="lazy" decoding="async">					<span class="dish-card__badge"><span class="spice" title="Mild heat"><span aria-hidden="true">🌶</span><span class="screen-reader-text">Mild heat</span></span></span>
+			</div>
+	<div class="dish-card__body">
+		<div class="dish-card__head">
+			<h3 class="dish-card__title">
+				<a href="/ember-oak/dish/slow-smoked-pork-ribs/" data-dish-open aria-haspopup="dialog">Slow-Smoked Pork Ribs</a>
+			</h3>
+			<p class="dish-card__price">$28</p>
+		</div>
+					<ul class="tags tags--small" aria-label="Dietary">
+									<li class="tag tag--gluten-free">Gluten-free</li>
+							</ul>
+				<p class="dish-card__story">Six hours over low oak smoke, glazed at the end with a dark, tangy sauce.</p>
+		<div class="dish-card__reveal">
+			<p><span class="dish-card__reveal-label">Ingredients:</span> pork ribs, oak smoke, molasses glaze, pickled onions, herbs</p>
+		</div>
+					<div class="dish-card__actions">
+				<button class="btn btn--small btn--ember" type="button" data-add-to-order data-product="39" data-has-modifiers="1">
+					Add to order<span class="screen-reader-text">: Slow-Smoked Pork Ribs</span>
+				</button>
+			</div>
+			</div>
+	<template data-dish-detail><div class="dish-detail">
+	<p class="dish-detail__course">Mains</p>
+	<h2 class="dish-detail__title" id="dish-38-title">Slow-Smoked Pork Ribs</h2>
+	<p class="dish-detail__price">$28 <span class="spice" title="Mild heat"><span aria-hidden="true">🌶</span><span class="screen-reader-text">Mild heat</span></span></p>
+			<ul class="tags" aria-label="Dietary">
+							<li class="tag tag--gluten-free">Gluten-free</li>
+					</ul>
+		<p class="dish-detail__story">Six hours over low oak smoke, glazed at the end with a dark, tangy sauce.</p>
+	<h3 class="dish-detail__sub">Ingredients</h3>
+	<p class="dish-detail__ingredients">pork ribs, oak smoke, molasses glaze, pickled onions, herbs</p>
+
+			<form class="dish-form" method="post" action="/ember-oak/dish/slow-smoked-pork-ribs/" data-add-form data-base-price="28">
+			<input type="hidden" name="add-to-cart" value="39">
+			<input type="hidden" name="product_id" value="39">
+							<fieldset class="choice-group">
+					<legend>Spice level</legend>
+											<label class="choice">
+							<input type="radio" name="eo_spice" value="mild"  checked='checked'>
+							<span>Mild</span>
+						</label>
+											<label class="choice">
+							<input type="radio" name="eo_spice" value="medium" >
+							<span>Medium</span>
+						</label>
+											<label class="choice">
+							<input type="radio" name="eo_spice" value="hot" >
+							<span>Hot</span>
+						</label>
+									</fieldset>
+										<fieldset class="choice-group">
+					<legend>Add-ons</legend>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="potatoes" data-price="5">
+							<span>Add rosemary crisp potatoes <span class="choice__price">+$5</span></span>
+						</label>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="greens" data-price="5">
+							<span>Add charred greens <span class="choice__price">+$5</span></span>
+						</label>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="sauce" data-price="1.5">
+							<span>Extra ember chilli sauce <span class="choice__price">+$1.50</span></span>
+						</label>
+									</fieldset>
+						<div class="dish-form__row">
+				<label class="qty">
+					<span class="qty__label">Quantity</span>
+					<input class="input input--qty" type="number" name="quantity" value="1" min="1" max="20" inputmode="numeric">
+				</label>
+				<button class="btn btn--ember" type="submit" data-add-submit>
+					Add to order · <span data-form-total>$28</span>
+				</button>
+			</div>
+			<p class="dish-form__status" role="status" aria-live="polite" data-form-status></p>
+		</form>
+	</div>
+</template>
+</article>
+									<article class="dish-card" data-dish data-dish-id="40" data-course="mains" data-diet="gluten-free">
+	<div class="dish-card__media">
+		<img src="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-salmon-640.webp" srcset="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-salmon-400.webp 400w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-salmon-640.webp 640w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-salmon-800.webp 800w" sizes="(min-width: 1100px) 360px, (min-width: 640px) 45vw, 92vw" width="640" height="640" alt="" loading="lazy" decoding="async">			</div>
+	<div class="dish-card__body">
+		<div class="dish-card__head">
+			<h3 class="dish-card__title">
+				<a href="/ember-oak/dish/cedar-smoked-salmon/" data-dish-open aria-haspopup="dialog">Cedar-Smoked Salmon</a>
+			</h3>
+			<p class="dish-card__price">$27</p>
+		</div>
+					<ul class="tags tags--small" aria-label="Dietary">
+									<li class="tag tag--gluten-free">Gluten-free</li>
+							</ul>
+				<p class="dish-card__story">A thick fillet cooked on a cedar plank near the fire, so it smokes as it roasts.</p>
+		<div class="dish-card__reveal">
+			<p><span class="dish-card__reveal-label">Ingredients:</span> salmon, cedar smoke, rosemary, lemon butter</p>
+		</div>
+					<div class="dish-card__actions">
+				<button class="btn btn--small btn--ember" type="button" data-add-to-order data-product="41" data-has-modifiers="1">
+					Add to order<span class="screen-reader-text">: Cedar-Smoked Salmon</span>
+				</button>
+			</div>
+			</div>
+	<template data-dish-detail><div class="dish-detail">
+	<p class="dish-detail__course">Mains</p>
+	<h2 class="dish-detail__title" id="dish-40-title">Cedar-Smoked Salmon</h2>
+	<p class="dish-detail__price">$27 </p>
+			<ul class="tags" aria-label="Dietary">
+							<li class="tag tag--gluten-free">Gluten-free</li>
+					</ul>
+		<p class="dish-detail__story">A thick fillet cooked on a cedar plank near the fire, so it smokes as it roasts.</p>
+	<h3 class="dish-detail__sub">Ingredients</h3>
+	<p class="dish-detail__ingredients">salmon, cedar smoke, rosemary, lemon butter</p>
+
+			<form class="dish-form" method="post" action="/ember-oak/dish/cedar-smoked-salmon/" data-add-form data-base-price="27">
+			<input type="hidden" name="add-to-cart" value="41">
+			<input type="hidden" name="product_id" value="41">
+										<fieldset class="choice-group">
+					<legend>Add-ons</legend>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="potatoes" data-price="5">
+							<span>Add rosemary crisp potatoes <span class="choice__price">+$5</span></span>
+						</label>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="greens" data-price="5">
+							<span>Add charred greens <span class="choice__price">+$5</span></span>
+						</label>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="sauce" data-price="1.5">
+							<span>Extra ember chilli sauce <span class="choice__price">+$1.50</span></span>
+						</label>
+									</fieldset>
+						<div class="dish-form__row">
+				<label class="qty">
+					<span class="qty__label">Quantity</span>
+					<input class="input input--qty" type="number" name="quantity" value="1" min="1" max="20" inputmode="numeric">
+				</label>
+				<button class="btn btn--ember" type="submit" data-add-submit>
+					Add to order · <span data-form-total>$27</span>
+				</button>
+			</div>
+			<p class="dish-form__status" role="status" aria-live="polite" data-form-status></p>
+		</form>
+	</div>
+</template>
+</article>
+							</div>
+		</section>
+					<section class="menu-section" id="sides" data-course-section="sides" aria-labelledby="h-sides">
+			<h2 class="menu-section__title" id="h-sides">Sides</h2>
+			<div class="dish-grid">
+									<article class="dish-card" data-dish data-dish-id="42" data-course="sides" data-diet="vegan gluten-free">
+	<div class="dish-card__media">
+		<img src="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-potatoes-640.webp" srcset="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-potatoes-400.webp 400w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-potatoes-640.webp 640w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-potatoes-800.webp 800w" sizes="(min-width: 1100px) 360px, (min-width: 640px) 45vw, 92vw" width="640" height="640" alt="" loading="lazy" decoding="async">			</div>
+	<div class="dish-card__body">
+		<div class="dish-card__head">
+			<h3 class="dish-card__title">
+				<a href="/ember-oak/dish/rosemary-crisp-potatoes/" data-dish-open aria-haspopup="dialog">Rosemary Crisp Potatoes</a>
+			</h3>
+			<p class="dish-card__price">$7</p>
+		</div>
+					<ul class="tags tags--small" aria-label="Dietary">
+									<li class="tag tag--vegan">Vegan</li>
+									<li class="tag tag--gluten-free">Gluten-free</li>
+							</ul>
+				<p class="dish-card__story">Small potatoes crushed and roasted in the oven until the edges shatter.</p>
+		<div class="dish-card__reveal">
+			<p><span class="dish-card__reveal-label">Ingredients:</span> new potatoes, rosemary, garlic, sea salt</p>
+		</div>
+					<div class="dish-card__actions">
+				<button class="btn btn--small btn--ember" type="button" data-add-to-order data-product="43" data-has-modifiers="0">
+					Add to order<span class="screen-reader-text">: Rosemary Crisp Potatoes</span>
+				</button>
+			</div>
+			</div>
+	<template data-dish-detail><div class="dish-detail">
+	<p class="dish-detail__course">Sides</p>
+	<h2 class="dish-detail__title" id="dish-42-title">Rosemary Crisp Potatoes</h2>
+	<p class="dish-detail__price">$7 </p>
+			<ul class="tags" aria-label="Dietary">
+							<li class="tag tag--vegan">Vegan</li>
+							<li class="tag tag--gluten-free">Gluten-free</li>
+					</ul>
+		<p class="dish-detail__story">Small potatoes crushed and roasted in the oven until the edges shatter.</p>
+	<h3 class="dish-detail__sub">Ingredients</h3>
+	<p class="dish-detail__ingredients">new potatoes, rosemary, garlic, sea salt</p>
+
+			<form class="dish-form" method="post" action="/ember-oak/dish/rosemary-crisp-potatoes/" data-add-form data-base-price="7">
+			<input type="hidden" name="add-to-cart" value="43">
+			<input type="hidden" name="product_id" value="43">
+									<div class="dish-form__row">
+				<label class="qty">
+					<span class="qty__label">Quantity</span>
+					<input class="input input--qty" type="number" name="quantity" value="1" min="1" max="20" inputmode="numeric">
+				</label>
+				<button class="btn btn--ember" type="submit" data-add-submit>
+					Add to order · <span data-form-total>$7</span>
+				</button>
+			</div>
+			<p class="dish-form__status" role="status" aria-live="polite" data-form-status></p>
+		</form>
+	</div>
+</template>
+</article>
+									<article class="dish-card" data-dish data-dish-id="44" data-course="sides" data-diet="vegetarian gluten-free spicy">
+	<div class="dish-card__media">
+		<img src="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-corn-640.webp" srcset="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-corn-400.webp 400w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-corn-640.webp 640w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-corn-800.webp 800w" sizes="(min-width: 1100px) 360px, (min-width: 640px) 45vw, 92vw" width="640" height="640" alt="" loading="lazy" decoding="async">					<span class="dish-card__badge"><span class="spice" title="Mild heat"><span aria-hidden="true">🌶</span><span class="screen-reader-text">Mild heat</span></span></span>
+			</div>
+	<div class="dish-card__body">
+		<div class="dish-card__head">
+			<h3 class="dish-card__title">
+				<a href="/ember-oak/dish/charred-corn-chilli-butter/" data-dish-open aria-haspopup="dialog">Charred Corn, Chilli Butter</a>
+			</h3>
+			<p class="dish-card__price">$7</p>
+		</div>
+					<ul class="tags tags--small" aria-label="Dietary">
+									<li class="tag tag--vegetarian">Vegetarian</li>
+									<li class="tag tag--gluten-free">Gluten-free</li>
+									<li class="tag tag--spicy">Spicy</li>
+							</ul>
+				<p class="dish-card__story">Corn grilled in its husk, then finished on the bars with chilli butter.</p>
+		<div class="dish-card__reveal">
+			<p><span class="dish-card__reveal-label">Ingredients:</span> sweetcorn, chilli butter, lime, smoked salt</p>
+		</div>
+					<div class="dish-card__actions">
+				<button class="btn btn--small btn--ember" type="button" data-add-to-order data-product="45" data-has-modifiers="0">
+					Add to order<span class="screen-reader-text">: Charred Corn, Chilli Butter</span>
+				</button>
+			</div>
+			</div>
+	<template data-dish-detail><div class="dish-detail">
+	<p class="dish-detail__course">Sides</p>
+	<h2 class="dish-detail__title" id="dish-44-title">Charred Corn, Chilli Butter</h2>
+	<p class="dish-detail__price">$7 <span class="spice" title="Mild heat"><span aria-hidden="true">🌶</span><span class="screen-reader-text">Mild heat</span></span></p>
+			<ul class="tags" aria-label="Dietary">
+							<li class="tag tag--vegetarian">Vegetarian</li>
+							<li class="tag tag--gluten-free">Gluten-free</li>
+							<li class="tag tag--spicy">Spicy</li>
+					</ul>
+		<p class="dish-detail__story">Corn grilled in its husk, then finished on the bars with chilli butter.</p>
+	<h3 class="dish-detail__sub">Ingredients</h3>
+	<p class="dish-detail__ingredients">sweetcorn, chilli butter, lime, smoked salt</p>
+
+			<form class="dish-form" method="post" action="/ember-oak/dish/charred-corn-chilli-butter/" data-add-form data-base-price="7">
+			<input type="hidden" name="add-to-cart" value="45">
+			<input type="hidden" name="product_id" value="45">
+									<div class="dish-form__row">
+				<label class="qty">
+					<span class="qty__label">Quantity</span>
+					<input class="input input--qty" type="number" name="quantity" value="1" min="1" max="20" inputmode="numeric">
+				</label>
+				<button class="btn btn--ember" type="submit" data-add-submit>
+					Add to order · <span data-form-total>$7</span>
+				</button>
+			</div>
+			<p class="dish-form__status" role="status" aria-live="polite" data-form-status></p>
+		</form>
+	</div>
+</template>
+</article>
+									<article class="dish-card" data-dish data-dish-id="46" data-course="sides" data-diet="vegan gluten-free">
+	<div class="dish-card__media">
+		<img src="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-greens-640.webp" srcset="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-greens-400.webp 400w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-greens-640.webp 640w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-greens-800.webp 800w" sizes="(min-width: 1100px) 360px, (min-width: 640px) 45vw, 92vw" width="640" height="640" alt="" loading="lazy" decoding="async">			</div>
+	<div class="dish-card__body">
+		<div class="dish-card__head">
+			<h3 class="dish-card__title">
+				<a href="/ember-oak/dish/pan-of-charred-greens/" data-dish-open aria-haspopup="dialog">Pan of Charred Greens</a>
+			</h3>
+			<p class="dish-card__price">$7</p>
+		</div>
+					<ul class="tags tags--small" aria-label="Dietary">
+									<li class="tag tag--vegan">Vegan</li>
+									<li class="tag tag--gluten-free">Gluten-free</li>
+							</ul>
+				<p class="dish-card__story">Broccoli, courgette and peppers tossed in a hot pan over the coals.</p>
+		<div class="dish-card__reveal">
+			<p><span class="dish-card__reveal-label">Ingredients:</span> broccoli, courgette, peppers, garlic, lemon</p>
+		</div>
+					<div class="dish-card__actions">
+				<button class="btn btn--small btn--ember" type="button" data-add-to-order data-product="47" data-has-modifiers="0">
+					Add to order<span class="screen-reader-text">: Pan of Charred Greens</span>
+				</button>
+			</div>
+			</div>
+	<template data-dish-detail><div class="dish-detail">
+	<p class="dish-detail__course">Sides</p>
+	<h2 class="dish-detail__title" id="dish-46-title">Pan of Charred Greens</h2>
+	<p class="dish-detail__price">$7 </p>
+			<ul class="tags" aria-label="Dietary">
+							<li class="tag tag--vegan">Vegan</li>
+							<li class="tag tag--gluten-free">Gluten-free</li>
+					</ul>
+		<p class="dish-detail__story">Broccoli, courgette and peppers tossed in a hot pan over the coals.</p>
+	<h3 class="dish-detail__sub">Ingredients</h3>
+	<p class="dish-detail__ingredients">broccoli, courgette, peppers, garlic, lemon</p>
+
+			<form class="dish-form" method="post" action="/ember-oak/dish/pan-of-charred-greens/" data-add-form data-base-price="7">
+			<input type="hidden" name="add-to-cart" value="47">
+			<input type="hidden" name="product_id" value="47">
+									<div class="dish-form__row">
+				<label class="qty">
+					<span class="qty__label">Quantity</span>
+					<input class="input input--qty" type="number" name="quantity" value="1" min="1" max="20" inputmode="numeric">
+				</label>
+				<button class="btn btn--ember" type="submit" data-add-submit>
+					Add to order · <span data-form-total>$7</span>
+				</button>
+			</div>
+			<p class="dish-form__status" role="status" aria-live="polite" data-form-status></p>
+		</form>
+	</div>
+</template>
+</article>
+									<article class="dish-card" data-dish data-dish-id="48" data-course="sides" data-diet="vegetarian">
+	<div class="dish-card__media">
+		<img src="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-bread-640.webp" srcset="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-bread-400.webp 400w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-bread-640.webp 640w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-bread-791.webp 791w" sizes="(min-width: 1100px) 360px, (min-width: 640px) 45vw, 92vw" width="640" height="640" alt="" loading="lazy" decoding="async">			</div>
+	<div class="dish-card__body">
+		<div class="dish-card__head">
+			<h3 class="dish-card__title">
+				<a href="/ember-oak/dish/ember-sourdough-cultured-butter/" data-dish-open aria-haspopup="dialog">Ember Sourdough &#038; Cultured Butter</a>
+			</h3>
+			<p class="dish-card__price">$6</p>
+		</div>
+					<ul class="tags tags--small" aria-label="Dietary">
+									<li class="tag tag--vegetarian">Vegetarian</li>
+							</ul>
+				<p class="dish-card__story">Our dark-crusted sourdough, baked in the oven as it cools each night.</p>
+		<div class="dish-card__reveal">
+			<p><span class="dish-card__reveal-label">Ingredients:</span> sourdough, cultured butter, sea salt</p>
+		</div>
+					<div class="dish-card__actions">
+				<button class="btn btn--small btn--ember" type="button" data-add-to-order data-product="49" data-has-modifiers="0">
+					Add to order<span class="screen-reader-text">: Ember Sourdough &#038; Cultured Butter</span>
+				</button>
+			</div>
+			</div>
+	<template data-dish-detail><div class="dish-detail">
+	<p class="dish-detail__course">Sides</p>
+	<h2 class="dish-detail__title" id="dish-48-title">Ember Sourdough &#038; Cultured Butter</h2>
+	<p class="dish-detail__price">$6 </p>
+			<ul class="tags" aria-label="Dietary">
+							<li class="tag tag--vegetarian">Vegetarian</li>
+					</ul>
+		<p class="dish-detail__story">Our dark-crusted sourdough, baked in the oven as it cools each night.</p>
+	<h3 class="dish-detail__sub">Ingredients</h3>
+	<p class="dish-detail__ingredients">sourdough, cultured butter, sea salt</p>
+
+			<form class="dish-form" method="post" action="/ember-oak/dish/ember-sourdough-cultured-butter/" data-add-form data-base-price="6">
+			<input type="hidden" name="add-to-cart" value="49">
+			<input type="hidden" name="product_id" value="49">
+									<div class="dish-form__row">
+				<label class="qty">
+					<span class="qty__label">Quantity</span>
+					<input class="input input--qty" type="number" name="quantity" value="1" min="1" max="20" inputmode="numeric">
+				</label>
+				<button class="btn btn--ember" type="submit" data-add-submit>
+					Add to order · <span data-form-total>$6</span>
+				</button>
+			</div>
+			<p class="dish-form__status" role="status" aria-live="polite" data-form-status></p>
+		</form>
+	</div>
+</template>
+</article>
+									<article class="dish-card" data-dish data-dish-id="50" data-course="sides" data-diet="vegetarian gluten-free">
+	<div class="dish-card__media">
+		<img src="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-carrots-640.webp" srcset="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-carrots-400.webp 400w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-carrots-640.webp 640w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-carrots-800.webp 800w" sizes="(min-width: 1100px) 360px, (min-width: 640px) 45vw, 92vw" width="640" height="640" alt="" loading="lazy" decoding="async">			</div>
+	<div class="dish-card__body">
+		<div class="dish-card__head">
+			<h3 class="dish-card__title">
+				<a href="/ember-oak/dish/roasted-heritage-carrots/" data-dish-open aria-haspopup="dialog">Roasted Heritage Carrots</a>
+			</h3>
+			<p class="dish-card__price">$8</p>
+		</div>
+					<ul class="tags tags--small" aria-label="Dietary">
+									<li class="tag tag--vegetarian">Vegetarian</li>
+									<li class="tag tag--gluten-free">Gluten-free</li>
+							</ul>
+				<p class="dish-card__story">Carrots roasted whole, dressed with whipped yoghurt and dill.</p>
+		<div class="dish-card__reveal">
+			<p><span class="dish-card__reveal-label">Ingredients:</span> heritage carrots, yoghurt, dill, honey, seeds</p>
+		</div>
+					<div class="dish-card__actions">
+				<button class="btn btn--small btn--ember" type="button" data-add-to-order data-product="51" data-has-modifiers="0">
+					Add to order<span class="screen-reader-text">: Roasted Heritage Carrots</span>
+				</button>
+			</div>
+			</div>
+	<template data-dish-detail><div class="dish-detail">
+	<p class="dish-detail__course">Sides</p>
+	<h2 class="dish-detail__title" id="dish-50-title">Roasted Heritage Carrots</h2>
+	<p class="dish-detail__price">$8 </p>
+			<ul class="tags" aria-label="Dietary">
+							<li class="tag tag--vegetarian">Vegetarian</li>
+							<li class="tag tag--gluten-free">Gluten-free</li>
+					</ul>
+		<p class="dish-detail__story">Carrots roasted whole, dressed with whipped yoghurt and dill.</p>
+	<h3 class="dish-detail__sub">Ingredients</h3>
+	<p class="dish-detail__ingredients">heritage carrots, yoghurt, dill, honey, seeds</p>
+
+			<form class="dish-form" method="post" action="/ember-oak/dish/roasted-heritage-carrots/" data-add-form data-base-price="8">
+			<input type="hidden" name="add-to-cart" value="51">
+			<input type="hidden" name="product_id" value="51">
+									<div class="dish-form__row">
+				<label class="qty">
+					<span class="qty__label">Quantity</span>
+					<input class="input input--qty" type="number" name="quantity" value="1" min="1" max="20" inputmode="numeric">
+				</label>
+				<button class="btn btn--ember" type="submit" data-add-submit>
+					Add to order · <span data-form-total>$8</span>
+				</button>
+			</div>
+			<p class="dish-form__status" role="status" aria-live="polite" data-form-status></p>
+		</form>
+	</div>
+</template>
+</article>
+							</div>
+		</section>
+					<section class="menu-section" id="desserts" data-course-section="desserts" aria-labelledby="h-desserts">
+			<h2 class="menu-section__title" id="h-desserts">Desserts</h2>
+			<div class="dish-grid">
+									<article class="dish-card" data-dish data-dish-id="52" data-course="desserts" data-diet="vegetarian gluten-free">
+	<div class="dish-card__media">
+		<img src="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-chocolate-640.webp" srcset="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-chocolate-400.webp 400w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-chocolate-640.webp 640w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-chocolate-800.webp 800w" sizes="(min-width: 1100px) 360px, (min-width: 640px) 45vw, 92vw" width="640" height="640" alt="" loading="lazy" decoding="async">			</div>
+	<div class="dish-card__body">
+		<div class="dish-card__head">
+			<h3 class="dish-card__title">
+				<a href="/ember-oak/dish/dark-chocolate-smoked-salt-pot/" data-dish-open aria-haspopup="dialog">Dark Chocolate &#038; Smoked Salt Pot</a>
+			</h3>
+			<p class="dish-card__price">$11</p>
+		</div>
+					<ul class="tags tags--small" aria-label="Dietary">
+									<li class="tag tag--vegetarian">Vegetarian</li>
+									<li class="tag tag--gluten-free">Gluten-free</li>
+							</ul>
+				<p class="dish-card__story">A dense chocolate pot set with cream and finished with salt smoked over the fire.</p>
+		<div class="dish-card__reveal">
+			<p><span class="dish-card__reveal-label">Ingredients:</span> dark chocolate, cream, smoked salt, cocoa</p>
+		</div>
+					<div class="dish-card__actions">
+				<button class="btn btn--small btn--ember" type="button" data-add-to-order data-product="53" data-has-modifiers="1">
+					Add to order<span class="screen-reader-text">: Dark Chocolate &#038; Smoked Salt Pot</span>
+				</button>
+			</div>
+			</div>
+	<template data-dish-detail><div class="dish-detail">
+	<p class="dish-detail__course">Desserts</p>
+	<h2 class="dish-detail__title" id="dish-52-title">Dark Chocolate &#038; Smoked Salt Pot</h2>
+	<p class="dish-detail__price">$11 </p>
+			<ul class="tags" aria-label="Dietary">
+							<li class="tag tag--vegetarian">Vegetarian</li>
+							<li class="tag tag--gluten-free">Gluten-free</li>
+					</ul>
+		<p class="dish-detail__story">A dense chocolate pot set with cream and finished with salt smoked over the fire.</p>
+	<h3 class="dish-detail__sub">Ingredients</h3>
+	<p class="dish-detail__ingredients">dark chocolate, cream, smoked salt, cocoa</p>
+
+			<form class="dish-form" method="post" action="/ember-oak/dish/dark-chocolate-smoked-salt-pot/" data-add-form data-base-price="11">
+			<input type="hidden" name="add-to-cart" value="53">
+			<input type="hidden" name="product_id" value="53">
+										<fieldset class="choice-group">
+					<legend>Add-ons</legend>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="cream" data-price="2">
+							<span>Add smoked vanilla cream <span class="choice__price">+$2</span></span>
+						</label>
+									</fieldset>
+						<div class="dish-form__row">
+				<label class="qty">
+					<span class="qty__label">Quantity</span>
+					<input class="input input--qty" type="number" name="quantity" value="1" min="1" max="20" inputmode="numeric">
+				</label>
+				<button class="btn btn--ember" type="submit" data-add-submit>
+					Add to order · <span data-form-total>$11</span>
+				</button>
+			</div>
+			<p class="dish-form__status" role="status" aria-live="polite" data-form-status></p>
+		</form>
+	</div>
+</template>
+</article>
+									<article class="dish-card" data-dish data-dish-id="54" data-course="desserts" data-diet="vegetarian">
+	<div class="dish-card__media">
+		<img src="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-tart-640.webp" srcset="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-tart-400.webp 400w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-tart-640.webp 640w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-tart-800.webp 800w" sizes="(min-width: 1100px) 360px, (min-width: 640px) 45vw, 92vw" width="640" height="640" alt="" loading="lazy" decoding="async">			</div>
+	<div class="dish-card__body">
+		<div class="dish-card__head">
+			<h3 class="dish-card__title">
+				<a href="/ember-oak/dish/raspberry-tart/" data-dish-open aria-haspopup="dialog">Raspberry Tart</a>
+			</h3>
+			<p class="dish-card__price">$10</p>
+		</div>
+					<ul class="tags tags--small" aria-label="Dietary">
+									<li class="tag tag--vegetarian">Vegetarian</li>
+							</ul>
+				<p class="dish-card__story">Crisp butter pastry, vanilla cream and a crown of fresh raspberries.</p>
+		<div class="dish-card__reveal">
+			<p><span class="dish-card__reveal-label">Ingredients:</span> butter pastry, vanilla cream, raspberries, mint</p>
+		</div>
+					<div class="dish-card__actions">
+				<button class="btn btn--small btn--ember" type="button" data-add-to-order data-product="55" data-has-modifiers="1">
+					Add to order<span class="screen-reader-text">: Raspberry Tart</span>
+				</button>
+			</div>
+			</div>
+	<template data-dish-detail><div class="dish-detail">
+	<p class="dish-detail__course">Desserts</p>
+	<h2 class="dish-detail__title" id="dish-54-title">Raspberry Tart</h2>
+	<p class="dish-detail__price">$10 </p>
+			<ul class="tags" aria-label="Dietary">
+							<li class="tag tag--vegetarian">Vegetarian</li>
+					</ul>
+		<p class="dish-detail__story">Crisp butter pastry, vanilla cream and a crown of fresh raspberries.</p>
+	<h3 class="dish-detail__sub">Ingredients</h3>
+	<p class="dish-detail__ingredients">butter pastry, vanilla cream, raspberries, mint</p>
+
+			<form class="dish-form" method="post" action="/ember-oak/dish/raspberry-tart/" data-add-form data-base-price="10">
+			<input type="hidden" name="add-to-cart" value="55">
+			<input type="hidden" name="product_id" value="55">
+										<fieldset class="choice-group">
+					<legend>Add-ons</legend>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="cream" data-price="2">
+							<span>Add smoked vanilla cream <span class="choice__price">+$2</span></span>
+						</label>
+									</fieldset>
+						<div class="dish-form__row">
+				<label class="qty">
+					<span class="qty__label">Quantity</span>
+					<input class="input input--qty" type="number" name="quantity" value="1" min="1" max="20" inputmode="numeric">
+				</label>
+				<button class="btn btn--ember" type="submit" data-add-submit>
+					Add to order · <span data-form-total>$10</span>
+				</button>
+			</div>
+			<p class="dish-form__status" role="status" aria-live="polite" data-form-status></p>
+		</form>
+	</div>
+</template>
+</article>
+									<article class="dish-card" data-dish data-dish-id="56" data-course="desserts" data-diet="vegetarian gluten-free">
+	<div class="dish-card__media">
+		<img src="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-cheesecake-640.webp" srcset="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-cheesecake-400.webp 400w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-cheesecake-640.webp 640w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-cheesecake-800.webp 800w" sizes="(min-width: 1100px) 360px, (min-width: 640px) 45vw, 92vw" width="640" height="640" alt="" loading="lazy" decoding="async">			</div>
+	<div class="dish-card__body">
+		<div class="dish-card__head">
+			<h3 class="dish-card__title">
+				<a href="/ember-oak/dish/burnt-basque-cheesecake/" data-dish-open aria-haspopup="dialog">Burnt Basque Cheesecake</a>
+			</h3>
+			<p class="dish-card__price">$10</p>
+		</div>
+					<ul class="tags tags--small" aria-label="Dietary">
+									<li class="tag tag--vegetarian">Vegetarian</li>
+									<li class="tag tag--gluten-free">Gluten-free</li>
+							</ul>
+				<p class="dish-card__story">Baked at high heat so the top caramelises dark while the middle stays soft.</p>
+		<div class="dish-card__reveal">
+			<p><span class="dish-card__reveal-label">Ingredients:</span> cream cheese, eggs, sugar, cinnamon</p>
+		</div>
+					<div class="dish-card__actions">
+				<button class="btn btn--small btn--ember" type="button" data-add-to-order data-product="57" data-has-modifiers="1">
+					Add to order<span class="screen-reader-text">: Burnt Basque Cheesecake</span>
+				</button>
+			</div>
+			</div>
+	<template data-dish-detail><div class="dish-detail">
+	<p class="dish-detail__course">Desserts</p>
+	<h2 class="dish-detail__title" id="dish-56-title">Burnt Basque Cheesecake</h2>
+	<p class="dish-detail__price">$10 </p>
+			<ul class="tags" aria-label="Dietary">
+							<li class="tag tag--vegetarian">Vegetarian</li>
+							<li class="tag tag--gluten-free">Gluten-free</li>
+					</ul>
+		<p class="dish-detail__story">Baked at high heat so the top caramelises dark while the middle stays soft.</p>
+	<h3 class="dish-detail__sub">Ingredients</h3>
+	<p class="dish-detail__ingredients">cream cheese, eggs, sugar, cinnamon</p>
+
+			<form class="dish-form" method="post" action="/ember-oak/dish/burnt-basque-cheesecake/" data-add-form data-base-price="10">
+			<input type="hidden" name="add-to-cart" value="57">
+			<input type="hidden" name="product_id" value="57">
+										<fieldset class="choice-group">
+					<legend>Add-ons</legend>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="cream" data-price="2">
+							<span>Add smoked vanilla cream <span class="choice__price">+$2</span></span>
+						</label>
+									</fieldset>
+						<div class="dish-form__row">
+				<label class="qty">
+					<span class="qty__label">Quantity</span>
+					<input class="input input--qty" type="number" name="quantity" value="1" min="1" max="20" inputmode="numeric">
+				</label>
+				<button class="btn btn--ember" type="submit" data-add-submit>
+					Add to order · <span data-form-total>$10</span>
+				</button>
+			</div>
+			<p class="dish-form__status" role="status" aria-live="polite" data-form-status></p>
+		</form>
+	</div>
+</template>
+</article>
+									<article class="dish-card" data-dish data-dish-id="58" data-course="desserts" data-diet="vegetarian gluten-free">
+	<div class="dish-card__media">
+		<img src="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-peaches-640.webp" srcset="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-peaches-400.webp 400w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-peaches-640.webp 640w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-peaches-800.webp 800w" sizes="(min-width: 1100px) 360px, (min-width: 640px) 45vw, 92vw" width="640" height="640" alt="" loading="lazy" decoding="async">			</div>
+	<div class="dish-card__body">
+		<div class="dish-card__head">
+			<h3 class="dish-card__title">
+				<a href="/ember-oak/dish/grilled-peaches-honey-pistachio/" data-dish-open aria-haspopup="dialog">Grilled Peaches, Honey &#038; Pistachio</a>
+			</h3>
+			<p class="dish-card__price">$10</p>
+		</div>
+					<ul class="tags tags--small" aria-label="Dietary">
+									<li class="tag tag--vegetarian">Vegetarian</li>
+									<li class="tag tag--gluten-free">Gluten-free</li>
+							</ul>
+				<p class="dish-card__story">Peaches caramelised on the grill and finished with warm honey and pistachio.</p>
+		<div class="dish-card__reveal">
+			<p><span class="dish-card__reveal-label">Ingredients:</span> peaches, honey, pistachio, bee pollen</p>
+		</div>
+					<div class="dish-card__actions">
+				<button class="btn btn--small btn--ember" type="button" data-add-to-order data-product="59" data-has-modifiers="1">
+					Add to order<span class="screen-reader-text">: Grilled Peaches, Honey &#038; Pistachio</span>
+				</button>
+			</div>
+			</div>
+	<template data-dish-detail><div class="dish-detail">
+	<p class="dish-detail__course">Desserts</p>
+	<h2 class="dish-detail__title" id="dish-58-title">Grilled Peaches, Honey &#038; Pistachio</h2>
+	<p class="dish-detail__price">$10 </p>
+			<ul class="tags" aria-label="Dietary">
+							<li class="tag tag--vegetarian">Vegetarian</li>
+							<li class="tag tag--gluten-free">Gluten-free</li>
+					</ul>
+		<p class="dish-detail__story">Peaches caramelised on the grill and finished with warm honey and pistachio.</p>
+	<h3 class="dish-detail__sub">Ingredients</h3>
+	<p class="dish-detail__ingredients">peaches, honey, pistachio, bee pollen</p>
+
+			<form class="dish-form" method="post" action="/ember-oak/dish/grilled-peaches-honey-pistachio/" data-add-form data-base-price="10">
+			<input type="hidden" name="add-to-cart" value="59">
+			<input type="hidden" name="product_id" value="59">
+										<fieldset class="choice-group">
+					<legend>Add-ons</legend>
+											<label class="choice">
+							<input type="checkbox" name="eo_addons[]" value="cream" data-price="2">
+							<span>Add smoked vanilla cream <span class="choice__price">+$2</span></span>
+						</label>
+									</fieldset>
+						<div class="dish-form__row">
+				<label class="qty">
+					<span class="qty__label">Quantity</span>
+					<input class="input input--qty" type="number" name="quantity" value="1" min="1" max="20" inputmode="numeric">
+				</label>
+				<button class="btn btn--ember" type="submit" data-add-submit>
+					Add to order · <span data-form-total>$10</span>
+				</button>
+			</div>
+			<p class="dish-form__status" role="status" aria-live="polite" data-form-status></p>
+		</form>
+	</div>
+</template>
+</article>
+							</div>
+		</section>
+					<section class="menu-section" id="drinks" data-course-section="drinks" aria-labelledby="h-drinks">
+			<h2 class="menu-section__title" id="h-drinks">Drinks</h2>
+			<div class="dish-grid">
+									<article class="dish-card" data-dish data-dish-id="60" data-course="drinks" data-diet="vegan gluten-free">
+	<div class="dish-card__media">
+		<img src="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-oldfashioned-640.webp" srcset="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-oldfashioned-400.webp 400w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-oldfashioned-640.webp 640w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-oldfashioned-800.webp 800w" sizes="(min-width: 1100px) 360px, (min-width: 640px) 45vw, 92vw" width="640" height="640" alt="" loading="lazy" decoding="async">			</div>
+	<div class="dish-card__body">
+		<div class="dish-card__head">
+			<h3 class="dish-card__title">
+				<a href="/ember-oak/dish/smoked-oak-old-fashioned/" data-dish-open aria-haspopup="dialog">Smoked Oak Old Fashioned</a>
+			</h3>
+			<p class="dish-card__price">$14</p>
+		</div>
+					<ul class="tags tags--small" aria-label="Dietary">
+									<li class="tag tag--vegan">Vegan</li>
+									<li class="tag tag--gluten-free">Gluten-free</li>
+							</ul>
+				<p class="dish-card__story">Bourbon stirred down with demerara and bitters, served under a puff of oak smoke.</p>
+		<div class="dish-card__reveal">
+			<p><span class="dish-card__reveal-label">Ingredients:</span> bourbon, demerara, bitters, orange peel, oak smoke</p>
+		</div>
+					<div class="dish-card__actions">
+				<button class="btn btn--small btn--ember" type="button" data-add-to-order data-product="61" data-has-modifiers="0">
+					Add to order<span class="screen-reader-text">: Smoked Oak Old Fashioned</span>
+				</button>
+			</div>
+			</div>
+	<template data-dish-detail><div class="dish-detail">
+	<p class="dish-detail__course">Drinks</p>
+	<h2 class="dish-detail__title" id="dish-60-title">Smoked Oak Old Fashioned</h2>
+	<p class="dish-detail__price">$14 </p>
+			<ul class="tags" aria-label="Dietary">
+							<li class="tag tag--vegan">Vegan</li>
+							<li class="tag tag--gluten-free">Gluten-free</li>
+					</ul>
+		<p class="dish-detail__story">Bourbon stirred down with demerara and bitters, served under a puff of oak smoke.</p>
+	<h3 class="dish-detail__sub">Ingredients</h3>
+	<p class="dish-detail__ingredients">bourbon, demerara, bitters, orange peel, oak smoke</p>
+
+			<form class="dish-form" method="post" action="/ember-oak/dish/smoked-oak-old-fashioned/" data-add-form data-base-price="14">
+			<input type="hidden" name="add-to-cart" value="61">
+			<input type="hidden" name="product_id" value="61">
+									<div class="dish-form__row">
+				<label class="qty">
+					<span class="qty__label">Quantity</span>
+					<input class="input input--qty" type="number" name="quantity" value="1" min="1" max="20" inputmode="numeric">
+				</label>
+				<button class="btn btn--ember" type="submit" data-add-submit>
+					Add to order · <span data-form-total>$14</span>
+				</button>
+			</div>
+			<p class="dish-form__status" role="status" aria-live="polite" data-form-status></p>
+		</form>
+	</div>
+</template>
+</article>
+									<article class="dish-card" data-dish data-dish-id="62" data-course="drinks" data-diet="vegan gluten-free">
+	<div class="dish-card__media">
+		<img src="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-wine-640.webp" srcset="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-wine-400.webp 400w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-wine-640.webp 640w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-wine-800.webp 800w" sizes="(min-width: 1100px) 360px, (min-width: 640px) 45vw, 92vw" width="640" height="640" alt="" loading="lazy" decoding="async">			</div>
+	<div class="dish-card__body">
+		<div class="dish-card__head">
+			<h3 class="dish-card__title">
+				<a href="/ember-oak/dish/house-red-by-the-glass/" data-dish-open aria-haspopup="dialog">House Red, by the Glass</a>
+			</h3>
+			<p class="dish-card__price">$12</p>
+		</div>
+					<ul class="tags tags--small" aria-label="Dietary">
+									<li class="tag tag--vegan">Vegan</li>
+									<li class="tag tag--gluten-free">Gluten-free</li>
+							</ul>
+				<p class="dish-card__story">A soft, dark-fruited red chosen to stand up to smoke and char.</p>
+		<div class="dish-card__reveal">
+			<p><span class="dish-card__reveal-label">Ingredients:</span> red wine</p>
+		</div>
+					<div class="dish-card__actions">
+				<button class="btn btn--small btn--ember" type="button" data-add-to-order data-product="63" data-has-modifiers="0">
+					Add to order<span class="screen-reader-text">: House Red, by the Glass</span>
+				</button>
+			</div>
+			</div>
+	<template data-dish-detail><div class="dish-detail">
+	<p class="dish-detail__course">Drinks</p>
+	<h2 class="dish-detail__title" id="dish-62-title">House Red, by the Glass</h2>
+	<p class="dish-detail__price">$12 </p>
+			<ul class="tags" aria-label="Dietary">
+							<li class="tag tag--vegan">Vegan</li>
+							<li class="tag tag--gluten-free">Gluten-free</li>
+					</ul>
+		<p class="dish-detail__story">A soft, dark-fruited red chosen to stand up to smoke and char.</p>
+	<h3 class="dish-detail__sub">Ingredients</h3>
+	<p class="dish-detail__ingredients">red wine</p>
+
+			<form class="dish-form" method="post" action="/ember-oak/dish/house-red-by-the-glass/" data-add-form data-base-price="12">
+			<input type="hidden" name="add-to-cart" value="63">
+			<input type="hidden" name="product_id" value="63">
+									<div class="dish-form__row">
+				<label class="qty">
+					<span class="qty__label">Quantity</span>
+					<input class="input input--qty" type="number" name="quantity" value="1" min="1" max="20" inputmode="numeric">
+				</label>
+				<button class="btn btn--ember" type="submit" data-add-submit>
+					Add to order · <span data-form-total>$12</span>
+				</button>
+			</div>
+			<p class="dish-form__status" role="status" aria-live="polite" data-form-status></p>
+		</form>
+	</div>
+</template>
+</article>
+									<article class="dish-card" data-dish data-dish-id="64" data-course="drinks" data-diet="vegan gluten-free">
+	<div class="dish-card__media">
+		<img src="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-spritz-640.webp" srcset="/ember-oak/wp-content/themes/ember-oak/assets/img/dish-spritz-400.webp 400w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-spritz-640.webp 640w, /ember-oak/wp-content/themes/ember-oak/assets/img/dish-spritz-800.webp 800w" sizes="(min-width: 1100px) 360px, (min-width: 640px) 45vw, 92vw" width="640" height="640" alt="" loading="lazy" decoding="async">			</div>
+	<div class="dish-card__body">
+		<div class="dish-card__head">
+			<h3 class="dish-card__title">
+				<a href="/ember-oak/dish/blood-orange-spritz-alcohol-free/" data-dish-open aria-haspopup="dialog">Blood Orange Spritz (alcohol-free)</a>
+			</h3>
+			<p class="dish-card__price">$8</p>
+		</div>
+					<ul class="tags tags--small" aria-label="Dietary">
+									<li class="tag tag--vegan">Vegan</li>
+									<li class="tag tag--gluten-free">Gluten-free</li>
+							</ul>
+				<p class="dish-card__story">Blood orange, bitter aperitivo syrup and soda over ice. No alcohol.</p>
+		<div class="dish-card__reveal">
+			<p><span class="dish-card__reveal-label">Ingredients:</span> blood orange, aperitivo syrup, soda, orange slice</p>
+		</div>
+					<div class="dish-card__actions">
+				<button class="btn btn--small btn--ember" type="button" data-add-to-order data-product="65" data-has-modifiers="0">
+					Add to order<span class="screen-reader-text">: Blood Orange Spritz (alcohol-free)</span>
+				</button>
+			</div>
+			</div>
+	<template data-dish-detail><div class="dish-detail">
+	<p class="dish-detail__course">Drinks</p>
+	<h2 class="dish-detail__title" id="dish-64-title">Blood Orange Spritz (alcohol-free)</h2>
+	<p class="dish-detail__price">$8 </p>
+			<ul class="tags" aria-label="Dietary">
+							<li class="tag tag--vegan">Vegan</li>
+							<li class="tag tag--gluten-free">Gluten-free</li>
+					</ul>
+		<p class="dish-detail__story">Blood orange, bitter aperitivo syrup and soda over ice. No alcohol.</p>
+	<h3 class="dish-detail__sub">Ingredients</h3>
+	<p class="dish-detail__ingredients">blood orange, aperitivo syrup, soda, orange slice</p>
+
+			<form class="dish-form" method="post" action="/ember-oak/dish/blood-orange-spritz-alcohol-free/" data-add-form data-base-price="8">
+			<input type="hidden" name="add-to-cart" value="65">
+			<input type="hidden" name="product_id" value="65">
+									<div class="dish-form__row">
+				<label class="qty">
+					<span class="qty__label">Quantity</span>
+					<input class="input input--qty" type="number" name="quantity" value="1" min="1" max="20" inputmode="numeric">
+				</label>
+				<button class="btn btn--ember" type="submit" data-add-submit>
+					Add to order · <span data-form-total>$8</span>
+				</button>
+			</div>
+			<p class="dish-form__status" role="status" aria-live="polite" data-form-status></p>
+		</form>
+	</div>
+</template>
+</article>
+							</div>
+		</section>
+		<div class="menu-empty" data-menu-empty hidden>
+		<p>No dishes match these filters.</p>
+		<button class="btn btn--ghost" type="button" data-filters-clear>Clear filters</button>
+	</div>
+</div>
+</div>
+<div class="order-bar" data-order-bar>
+	<button class="btn btn--ember btn--block" type="button" aria-controls="cart-drawer" aria-expanded="false" data-cart-toggle>
+		View order (<span data-cart-count-mirror>0</span>)
+	</button>
+</div>
+<dialog class="modal" id="dish-modal" aria-labelledby="dish-modal-title" data-dish-modal>
+	<div class="modal__inner">
+		<button class="modal__close icon-btn" type="button" data-modal-close><span aria-hidden="true">×</span><span class="screen-reader-text">Close dish details</span></button>
+		<div class="modal__media" data-modal-media></div>
+		<div class="modal__body" data-modal-body></div>
+	</div>
+</dialog>
+</main>
+
+<footer class="site-footer">
+	<div class="container site-footer__grid">
+		<div class="site-footer__brand">
+			<p class="brand brand--footer"><span>Ember</span> <span class="brand__amp" aria-hidden="true">&amp;</span><span class="screen-reader-text">and</span> <span>Oak</span></p>
+			<p>A wood-fired kitchen and bar. Everything here is cooked over oak.</p>
+			<p class="demo-notice"><span class="demo-notice__tag">Demo restaurant, fictional brand.</span> No payments, no real bookings, no emails sent. Reviews are sample content.</p>		</div>
+		<div>
+			<h2 class="site-footer__heading">Hours</h2>
+			<dl class="hours "><div class="hours__row"><dt>Monday</dt><dd>Closed</dd></div><div class="hours__row"><dt>Tuesday – Thursday</dt><dd>5:00 pm – 10:00 pm</dd></div><div class="hours__row"><dt>Friday</dt><dd>5:00 pm – 11:00 pm</dd></div><div class="hours__row"><dt>Saturday</dt><dd>12:00 pm – 11:00 pm</dd></div><div class="hours__row"><dt>Sunday</dt><dd>12:00 pm – 9:00 pm</dd></div></dl>		</div>
+		<div>
+			<h2 class="site-footer__heading">Find us</h2>
+			<address class="address"><span>14 Cinder Row</span><span>Harrow Bay 00000</span><a href="tel:+1-555-014-2380">(555) 014-2380</a><a href="mailto:hello@ember-oak.example">hello@ember-oak.example</a></address>		</div>
+		<div>
+			<h2 class="site-footer__heading">Explore</h2>
+			<ul class="footer-nav"><li><a href="/ember-oak/menu/">Menu</a></li><li><a href="/ember-oak/order/" aria-current="page">Order pickup</a></li><li><a href="/ember-oak/events/">Events</a></li><li><a href="/ember-oak/gift-cards/">Gift cards</a></li><li><a href="/ember-oak/about/">About</a></li><li><a href="/ember-oak/contact/">Contact</a></li></ul>			<ul class="footer-nav footer-nav--small">
+				<li><a href="/ember-oak/reservations/">Book a table</a></li>
+				<li><a href="/ember-oak/order-status/">Order status</a></li>
+				<li><a href="https://github.com/aimenkhan007/ember-oak/blob/main/assets/credits.md">Image credits</a></li>
+			</ul>
+		</div>
+	</div>
+	<div class="container site-footer__legal">
+		<p class="attribution">Independent demo inspired by restaurant and e-commerce sites I have built. Fictional restaurant and data.</p>
+		<p>© 2026 Ember &amp; Oak (fictional). Photos: Pixabay, credited in the repository.</p>
+	</div>
+</footer>
+
+<dialog class="drawer drawer--cart" id="cart-drawer" aria-labelledby="cart-drawer-title" data-drawer>
+	<div class="drawer__head">
+		<h2 class="drawer__title" id="cart-drawer-title">Your pickup order</h2>
+		<button class="drawer__close" type="button" data-drawer-close><span aria-hidden="true">×</span><span class="screen-reader-text">Close order</span></button>
+	</div>
+	<div class="cart-drawer__content" data-cart-content><div class="cart-empty"><p>Your order is empty. Pick something from the fire.</p><a class="btn btn--ghost" href="/ember-oak/menu/">Browse the menu</a></div></div></dialog>
+<script id="eo-data" type="application/json">{"restUrl":"\/ember-oak\/wp-json\/","restNonce":"2aba3e60fb","cartNonce":"4ecfac92a7","ajaxUrl":"\/?wc-ajax=%%endpoint%%","cartUrl":"\/ember-oak\/cart\/","checkout":"\/ember-oak\/checkout\/","currency":"$"}</script>
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/ember-oak/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script id="ember-oak-main-js-module" src="/ember-oak/wp-content/themes/ember-oak/dist/main.js?ver=1797594096" type="module"></script>
+<script id="ember-oak-menu-js-module" src="/ember-oak/wp-content/themes/ember-oak/dist/menu.js?ver=1797594096" type="module"></script>
+<script id="wc-no-js">
+		(function () {
+			var c = document.body.className;
+			c = c.replace(/woocommerce-no-js/, 'woocommerce-js');
+			document.body.className = c;
+		})();
+		
+</script>
+</body>
+</html>
