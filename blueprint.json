@@ -2,31 +2,80 @@
   "$schema": "https://playground.wordpress.net/blueprint-schema.json",
   "meta": {
     "title": "Ember & Oak: demo restaurant, fictional brand",
-    "description": "Wood-fired restaurant demo: custom theme, WooCommerce pickup ordering (Pay at pickup, no payment taken), reservations plugin. Fictional restaurant and data.",
+    "description": "Wood-fired restaurant demo: custom theme, WooCommerce pickup ordering (Pay at pickup, no payment taken), reservations plugin. Fictional restaurant and data. Pinned: repo tag v1.0.0, WooCommerce 11.4.1.",
     "author": "aimenkhan007",
-    "categories": ["Themes", "WooCommerce"]
+    "categories": [
+      "Themes",
+      "WooCommerce"
+    ]
   },
   "landingPage": "/",
   "login": true,
-  "preferredVersions": { "php": "8.3", "wp": "latest" },
-  "features": { "networking": true },
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "latest"
+  },
+  "features": {
+    "networking": true
+  },
   "steps": [
-    { "step": "installPlugin", "pluginData": { "resource": "wordpress.org/plugins", "slug": "woocommerce" }, "options": { "activate": true } },
     {
       "step": "installPlugin",
-      "pluginData": { "resource": "git:directory", "url": "https://github.com/aimenkhan007/ember-oak", "ref": "main", "refType": "branch", "path": "wordpress/wp-content/plugins/eo-core" },
-      "options": { "activate": true, "targetFolderName": "eo-core" }
+      "pluginData": {
+        "resource": "url",
+        "url": "https://downloads.wordpress.org/plugin/woocommerce.11.4.1.zip",
+        "caption": "Installing WooCommerce 11.4.1"
+      },
+      "options": {
+        "activate": true,
+        "targetFolderName": "woocommerce"
+      }
     },
     {
       "step": "installPlugin",
-      "pluginData": { "resource": "git:directory", "url": "https://github.com/aimenkhan007/ember-oak", "ref": "main", "refType": "branch", "path": "wordpress/wp-content/plugins/eo-reservations" },
-      "options": { "activate": true, "targetFolderName": "eo-reservations" }
+      "pluginData": {
+        "resource": "git:directory",
+        "url": "https://github.com/aimenkhan007/ember-oak",
+        "ref": "v1.0.0",
+        "refType": "tag",
+        "path": "wordpress/wp-content/plugins/eo-core"
+      },
+      "options": {
+        "activate": true,
+        "targetFolderName": "eo-core"
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "git:directory",
+        "url": "https://github.com/aimenkhan007/ember-oak",
+        "ref": "v1.0.0",
+        "refType": "tag",
+        "path": "wordpress/wp-content/plugins/eo-reservations"
+      },
+      "options": {
+        "activate": true,
+        "targetFolderName": "eo-reservations"
+      }
     },
     {
       "step": "installTheme",
-      "themeData": { "resource": "git:directory", "url": "https://github.com/aimenkhan007/ember-oak", "ref": "main", "refType": "branch", "path": "wordpress/wp-content/themes/ember-oak" },
-      "options": { "activate": true, "targetFolderName": "ember-oak" }
+      "themeData": {
+        "resource": "git:directory",
+        "url": "https://github.com/aimenkhan007/ember-oak",
+        "ref": "v1.0.0",
+        "refType": "tag",
+        "path": "wordpress/wp-content/themes/ember-oak"
+      },
+      "options": {
+        "activate": true,
+        "targetFolderName": "ember-oak"
+      }
     },
-    { "step": "wp-cli", "command": "wp eo seed" }
+    {
+      "step": "wp-cli",
+      "command": "wp eo seed"
+    }
   ]
 }
