@@ -1,11 +1,11 @@
 {
   "home": {
-    "initialGzip": 5785,
-    "totalGzip": 57776,
+    "initialGzip": 6002,
+    "totalGzip": 57993,
     "files": [
       {
         "file": "main.js",
-        "gzip": 1390,
+        "gzip": 1610,
         "loadedLater": false
       },
       {
@@ -20,7 +20,7 @@
       },
       {
         "file": "home.js",
-        "gzip": 2529,
+        "gzip": 2526,
         "loadedLater": false
       },
       {
@@ -46,12 +46,12 @@
     ]
   },
   "menu": {
-    "initialGzip": 4537,
-    "totalGzip": 4537,
+    "initialGzip": 4757,
+    "totalGzip": 4757,
     "files": [
       {
         "file": "main.js",
-        "gzip": 1390,
+        "gzip": 1610,
         "loadedLater": false
       },
       {
@@ -72,12 +72,12 @@
     ]
   },
   "other": {
-    "initialGzip": 3256,
-    "totalGzip": 3256,
+    "initialGzip": 3476,
+    "totalGzip": 3476,
     "files": [
       {
         "file": "main.js",
-        "gzip": 1390,
+        "gzip": 1610,
         "loadedLater": false
       },
       {

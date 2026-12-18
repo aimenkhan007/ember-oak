@@ -53,3 +53,13 @@ test.describe('axe', () => {
     await check(page);
   });
 });
+
+test('with motion allowed the hero video loads a real MP4', async ({ page }) => {
+  const mp4 = page.waitForResponse((r) => /hero-(720|1080)\.mp4/.test(r.url()), { timeout: 15_000 });
+  await page.goto('/');
+  const res = await mp4;
+  expect([200, 206]).toContain(res.status());
+  await expect(page.locator('[data-video-toggle]')).toBeVisible();
+  const src = await page.locator('[data-hero-video]').evaluate((v) => v.currentSrc);
+  expect(src).toMatch(/hero-(720|1080)\.mp4$/);
+});

@@ -25,3 +25,7 @@ playwright-report/
 .phpunit.result.cache
 playground/.cache/
 tools/
+
+# Full Lighthouse reports (summaries are committed)
+docs/lighthouse/*/*-mobile.json
+docs/lighthouse/*/*-desktop.json

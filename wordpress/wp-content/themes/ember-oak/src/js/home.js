@@ -13,7 +13,7 @@ let stopEmbers = null;
 
 function startVideo() {
   if (!video || reducedMotion() || saveData()) return;
-  const src = window.innerWidth >= 1000 && (window.devicePixelRatio || 1) <= 2 ? video.dataset.src1080 : video.dataset.src720;
+  const src = window.innerWidth >= 1000 && (window.devicePixelRatio || 1) <= 2 ? video.dataset.videoHd : video.dataset.videoSd;
   video.src = src;
   video.muted = true;
   video.addEventListener('playing', () => video.classList.add('is-playing'), { once: true });

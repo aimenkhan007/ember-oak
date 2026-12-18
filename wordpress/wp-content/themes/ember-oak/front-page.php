@@ -34,7 +34,7 @@ $eo_story   = array(
 		);
 		?>
 		<video class="hero__video" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" disableremoteplayback
-			data-hero-video data-src-1080="<?php echo esc_url( $eo_video . 'hero-1080.mp4' ); ?>" data-src-720="<?php echo esc_url( $eo_video . 'hero-720.mp4' ); ?>"></video>
+			data-hero-video data-video-hd="<?php echo esc_url( $eo_video . 'hero-1080.mp4' ); ?>" data-video-sd="<?php echo esc_url( $eo_video . 'hero-720.mp4' ); ?>"></video>
 		<div class="hero__shade"></div>
 	</div>
 	<canvas class="hero__embers" aria-hidden="true" data-embers></canvas>

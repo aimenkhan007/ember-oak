@@ -37,7 +37,7 @@ $eo_cart_count = ( function_exists( 'WC' ) && WC()->cart ) ? WC()->cart->get_car
 				<span class="cart-count" data-cart-count><?php echo (int) $eo_cart_count; ?></span>
 			</button>
 			<a class="btn btn--ember btn--magnetic header-book" href="<?php echo esc_url( home_url( '/reservations/' ) ); ?>" data-magnetic><?php esc_html_e( 'Book a table', 'ember-oak' ); ?></a>
-			<button class="nav-toggle" type="button" aria-controls="nav-drawer" aria-expanded="false" data-nav-toggle>
+			<button class="nav-toggle" type="button" aria-controls="nav-drawer" aria-expanded="false" aria-label="<?php esc_attr_e( 'Menu', 'ember-oak' ); ?>" data-nav-toggle>
 				<span class="nav-toggle__bars" aria-hidden="true"></span>
 				<span class="nav-toggle__label"><?php esc_html_e( 'Menu', 'ember-oak' ); ?></span>
 			</button>

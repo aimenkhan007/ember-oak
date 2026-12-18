@@ -101,5 +101,26 @@ document.querySelectorAll('[data-print]').forEach((b) => b.addEventListener('cli
 
 // Static export: booking and ordering live in the Playground version.
 if (staticDemoUrl()) {
-  document.querySelectorAll('a[href*="/reservations/"], a[href*="/checkout/"], a[href*="/order-status/"]').forEach((a) => { a.href = staticDemoUrl(); });
+  const url = staticDemoUrl();
+  document.querySelectorAll('a[href*="/reservations/"], a[href*="/checkout/"], a[href*="/cart/"], a[href*="/order-status/"], a[href*="/manage-reservation/"]').forEach((a) => { a.href = url; });
+  // Forms need PHP: explain instead of failing. Capture phase runs before the forms' own handlers.
+  document.addEventListener('submit', (e) => {
+    const form = e.target;
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    let msg = form.querySelector('[data-static-msg]');
+    if (!msg) {
+      msg = document.createElement('p');
+      msg.className = 'notice';
+      msg.dataset.staticMsg = '';
+      msg.setAttribute('role', 'status');
+      const link = document.createElement('a');
+      link.href = url;
+      link.textContent = 'open the live WordPress demo';
+      msg.append('This is the static preview, so ordering, gift cards and enquiries are switched off. To try them, ', link, '.');
+      form.append(msg);
+    }
+    msg.querySelector('a').focus();
+  }, true);
+  document.querySelectorAll('[data-cart-toggle]').forEach((b) => b.setAttribute('hidden', ''));
 }

@@ -1,0 +1,107 @@
+[
+  {
+    "page": "home",
+    "formFactor": "mobile",
+    "performance": 99,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 92,
+    "lcp": "2.2 s",
+    "cls": "0.002",
+    "tbt": "0 ms",
+    "fcp": "1.2 s",
+    "ttfb": "Root document took 0 ms",
+    "failing": [
+      "total-byte-weight",
+      "unused-css-rules",
+      "unused-javascript",
+      "canonical",
+      "document-latency-insight",
+      "image-delivery-insight",
+      "network-dependency-tree-insight",
+      "render-blocking-insight"
+    ],
+    "lighthouseVersion": "13.9.0",
+    "fetchTime": "2026-12-18T12:03:59.407Z",
+    "runs": 3
+  },
+  {
+    "page": "home",
+    "formFactor": "desktop",
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 92,
+    "lcp": "0.6 s",
+    "cls": "0.001",
+    "tbt": "0 ms",
+    "fcp": "0.3 s",
+    "ttfb": "Root document took 0 ms",
+    "failing": [
+      "total-byte-weight",
+      "unused-css-rules",
+      "unused-javascript",
+      "canonical",
+      "document-latency-insight",
+      "image-delivery-insight",
+      "network-dependency-tree-insight",
+      "render-blocking-insight"
+    ],
+    "lighthouseVersion": "13.9.0",
+    "fetchTime": "2026-12-18T12:04:15.963Z",
+    "runs": 3
+  },
+  {
+    "page": "menu",
+    "formFactor": "mobile",
+    "performance": 92,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 92,
+    "lcp": "3.3 s",
+    "cls": "0.002",
+    "tbt": "0 ms",
+    "fcp": "1.7 s",
+    "ttfb": "Root document took 0 ms",
+    "failing": [
+      "largest-contentful-paint",
+      "unused-css-rules",
+      "canonical",
+      "document-latency-insight",
+      "image-delivery-insight",
+      "network-dependency-tree-insight",
+      "render-blocking-insight"
+    ],
+    "lighthouseVersion": "13.9.0",
+    "fetchTime": "2026-12-18T12:04:27.484Z",
+    "runs": 3
+  },
+  {
+    "page": "menu",
+    "formFactor": "desktop",
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 92,
+    "lcp": "0.8 s",
+    "cls": "0.001",
+    "tbt": "0 ms",
+    "fcp": "0.3 s",
+    "ttfb": "Root document took 0 ms",
+    "failing": [
+      "unused-css-rules",
+      "canonical",
+      "document-latency-insight",
+      "image-delivery-insight",
+      "network-dependency-tree-insight",
+      "render-blocking-insight"
+    ],
+    "lighthouseVersion": "13.9.0",
+    "fetchTime": "2026-12-18T12:04:48.349Z",
+    "runs": 3
+  },
+  {
+    "page": "reservations",
+    "skipped": 404
+  }
+]
