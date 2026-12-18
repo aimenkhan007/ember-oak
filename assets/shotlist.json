@@ -1,47 +1,250 @@
 {
   "_note": "Shot list from docs/BUILD_GUIDE.md, expanded to one photo per dish (28 dishes). kind: square = dish (1:1 crop), wide = 3:2, story = 16:10.",
   "slots": [
-    { "key": "dining-1", "kind": "wide", "q": "restaurant interior dark", "alt": "Empty dining room in warm low light with wooden tables" },
-    { "key": "dining-2", "kind": "wide", "q": "candle dinner table", "alt": "Candlelit table set for dinner" },
-    { "key": "dining-3", "kind": "wide", "q": "bar counter night", "alt": "Moody bar counter glowing in the evening" },
-    { "key": "kitchen-1", "kind": "wide", "q": "wood fired oven fire", "alt": "Flames inside a wood-fired oven" },
-    { "key": "kitchen-2", "kind": "wide", "q": "vegetables grill fire", "alt": "Vegetables charring over a live fire" },
-    { "key": "kitchen-3", "kind": "wide", "q": "chef hands plating food", "alt": "Hands finishing a plate in the kitchen" },
-    { "key": "story-1", "kind": "story", "q": "firewood stack", "alt": "Split oak logs stacked and drying" },
-    { "key": "story-2", "kind": "story", "q": "embers glowing", "alt": "Glowing embers close up" },
-    { "key": "story-3", "kind": "story", "q": "cast iron pan", "alt": "A cast iron pan over heat" },
-    { "key": "story-4", "kind": "story", "q": "plated dish restaurant", "alt": "A finished plated dish" },
-    { "key": "events", "kind": "story", "q": "banquet table setting", "alt": "A long table set for a private dinner" },
-    { "key": "giftcard", "kind": "story", "q": "gift box ribbon", "alt": "A gift wrapped with ribbon" },
-
-    { "key": "dish-burrata", "kind": "square", "q": "burrata tomato" },
-    { "key": "dish-octopus", "kind": "square", "q": "grilled octopus" },
-    { "key": "dish-flatbread", "kind": "square", "q": "hummus flatbread" },
-    { "key": "dish-cauliflower", "kind": "square", "q": "roasted cauliflower" },
-    { "key": "dish-prawns", "kind": "square", "q": "grilled prawns" },
-    { "key": "dish-bruschetta", "kind": "square", "q": "bruschetta" },
-    { "key": "dish-ribeye", "kind": "square", "q": "steak sliced" },
-    { "key": "dish-margherita", "kind": "square", "q": "pizza margherita" },
-    { "key": "dish-diavola", "kind": "square", "q": "salami pizza" },
-    { "key": "dish-bream", "kind": "square", "q": "grilled whole fish" },
-    { "key": "dish-lamb", "kind": "square", "q": "lamb chops" },
-    { "key": "dish-risotto", "kind": "square", "q": "mushroom risotto" },
-    { "key": "dish-chicken", "kind": "square", "q": "grilled chicken" },
-    { "key": "dish-aubergine", "kind": "square", "q": "grilled eggplant" },
-    { "key": "dish-ribs", "kind": "square", "q": "barbecue ribs" },
-    { "key": "dish-salmon", "kind": "square", "q": "grilled salmon" },
-    { "key": "dish-potatoes", "kind": "square", "q": "roasted potatoes rosemary" },
-    { "key": "dish-corn", "kind": "square", "q": "grilled corn" },
-    { "key": "dish-greens", "kind": "square", "q": "grilled broccoli" },
-    { "key": "dish-bread", "kind": "square", "q": "sourdough bread" },
-    { "key": "dish-carrots", "kind": "square", "q": "roasted carrots" },
-    { "key": "dish-chocolate", "kind": "square", "q": "chocolate dessert" },
-    { "key": "dish-tart", "kind": "square", "q": "berry tart" },
-    { "key": "dish-cheesecake", "kind": "square", "q": "cheesecake" },
-    { "key": "dish-peaches", "kind": "square", "q": "grilled peaches" },
-    { "key": "dish-oldfashioned", "kind": "square", "q": "whiskey cocktail" },
-    { "key": "dish-wine", "kind": "square", "q": "red wine glass" },
-    { "key": "dish-spritz", "kind": "square", "q": "orange cocktail" }
+    {
+      "key": "dining-1",
+      "kind": "wide",
+      "q": "restaurant interior dark",
+      "alt": "Long wooden bar counter under low copper pendant lights"
+    },
+    {
+      "key": "dining-2",
+      "kind": "wide",
+      "q": "candle dinner table",
+      "alt": "Crystal wine glass and folded napkin on a red tablecloth, candles glowing behind"
+    },
+    {
+      "key": "dining-3",
+      "kind": "wide",
+      "q": "bar counter night",
+      "alt": "Warmly lit restaurant floor with an open kitchen counter in the evening"
+    },
+    {
+      "key": "kitchen-1",
+      "kind": "wide",
+      "q": "wood fired oven fire",
+      "alt": "Pizza on an iron pan in front of burning logs in a wood-fired oven"
+    },
+    {
+      "key": "kitchen-2",
+      "kind": "wide",
+      "q": "vegetables grill fire",
+      "alt": "Two halved onions charring on a grill over glowing coals"
+    },
+    {
+      "key": "kitchen-3",
+      "kind": "wide",
+      "q": "chef hands plating food",
+      "alt": "Chef's hands finishing a row of small plates at the pass"
+    },
+    {
+      "key": "story-1",
+      "kind": "story",
+      "q": "firewood stack",
+      "alt": "Stacked split oak logs, cut ends facing out"
+    },
+    {
+      "key": "story-2",
+      "kind": "story",
+      "q": "embers glowing",
+      "alt": "Glowing orange embers and charred logs in a fire pit"
+    },
+    {
+      "key": "story-3",
+      "kind": "story",
+      "q": "cast iron pan",
+      "alt": "Two steaks with rosemary sprigs searing in a dark pan"
+    },
+    {
+      "key": "story-4",
+      "kind": "story",
+      "q": "plated dish restaurant",
+      "alt": "Green tagliatelle tossed with nuts in a black pan"
+    },
+    {
+      "key": "events",
+      "kind": "story",
+      "q": "banquet table setting",
+      "alt": "Long candlelit dinner table set with glasses and plates in a wood-panelled room"
+    },
+    {
+      "key": "giftcard",
+      "kind": "story",
+      "q": "gift box ribbon",
+      "alt": "Black gift box tied with a teal ribbon on a wooden table"
+    },
+    {
+      "key": "dish-burrata",
+      "kind": "square",
+      "q": "burrata tomato",
+      "alt": "Burrata on sliced red, yellow and green tomatoes with basil"
+    },
+    {
+      "key": "dish-octopus",
+      "kind": "square",
+      "q": "grilled octopus",
+      "alt": "Charred octopus tentacle with lemon wedges and parsley"
+    },
+    {
+      "key": "dish-flatbread",
+      "kind": "square",
+      "q": "hummus flatbread",
+      "alt": "Folded flatbread beside a bowl of chickpea dip topped with olives"
+    },
+    {
+      "key": "dish-cauliflower",
+      "kind": "square",
+      "q": "roasted cauliflower",
+      "alt": "Charred onions, peppers and cauliflower on a grill"
+    },
+    {
+      "key": "dish-prawns",
+      "kind": "square",
+      "q": "grilled prawns",
+      "alt": "Whole grilled prawns with blackened shells"
+    },
+    {
+      "key": "dish-bruschetta",
+      "kind": "square",
+      "q": "bruschetta",
+      "alt": "Toasted bread topped with diced tomato, feta and thyme"
+    },
+    {
+      "key": "dish-ribeye",
+      "kind": "square",
+      "q": "steak sliced",
+      "alt": "Sliced pink steak with grilled green beans"
+    },
+    {
+      "key": "dish-margherita",
+      "kind": "square",
+      "q": "pizza margherita",
+      "alt": "Margherita pizza with tomato, mozzarella and basil on a wooden board"
+    },
+    {
+      "key": "dish-diavola",
+      "kind": "square",
+      "q": "salami pizza",
+      "alt": "Spicy salami pizza with basil on a metal pizza peel"
+    },
+    {
+      "key": "dish-bream",
+      "kind": "square",
+      "q": "grilled whole fish",
+      "alt": "Whole grilled sea bream with lemon, parsley and red onion"
+    },
+    {
+      "key": "dish-lamb",
+      "kind": "square",
+      "q": "lamb chops",
+      "alt": "Grilled chops topped with herb butter, with potatoes and salad"
+    },
+    {
+      "key": "dish-risotto",
+      "kind": "square",
+      "q": "mushroom risotto",
+      "alt": "Creamy risotto with sliced wild mushrooms"
+    },
+    {
+      "key": "dish-chicken",
+      "kind": "square",
+      "q": "grilled chicken",
+      "alt": "Two blackened roast chicken pieces on flatbread"
+    },
+    {
+      "key": "dish-aubergine",
+      "kind": "square",
+      "q": "grilled eggplant",
+      "alt": "Whole aubergine with dark grill marks over the fire"
+    },
+    {
+      "key": "dish-ribs",
+      "kind": "square",
+      "q": "barbecue ribs",
+      "alt": "Glazed smoked pork ribs with fresh herbs"
+    },
+    {
+      "key": "dish-salmon",
+      "kind": "square",
+      "q": "grilled salmon",
+      "alt": "Thick salmon steak with a smoky charred top"
+    },
+    {
+      "key": "dish-potatoes",
+      "kind": "square",
+      "q": "roasted potatoes rosemary",
+      "alt": "Golden crisp potatoes tossed with rosemary"
+    },
+    {
+      "key": "dish-corn",
+      "kind": "square",
+      "q": "grilled corn",
+      "alt": "Corn cobs charred black in places"
+    },
+    {
+      "key": "dish-greens",
+      "kind": "square",
+      "q": "grilled broccoli",
+      "alt": "Pan of charred green peppers, broccoli, courgette and red pepper"
+    },
+    {
+      "key": "dish-bread",
+      "kind": "square",
+      "q": "sourdough bread",
+      "alt": "Cut loaf of sourdough showing an open crumb"
+    },
+    {
+      "key": "dish-carrots",
+      "kind": "square",
+      "q": "roasted carrots",
+      "alt": "Roasted orange and purple carrots with dill on a white plate"
+    },
+    {
+      "key": "dish-chocolate",
+      "kind": "square",
+      "q": "chocolate dessert",
+      "alt": "Dark chocolate pot topped with flakes of salt"
+    },
+    {
+      "key": "dish-tart",
+      "kind": "square",
+      "q": "berry tart",
+      "alt": "Tart filled with custard, topped with raspberries and whipped cream"
+    },
+    {
+      "key": "dish-cheesecake",
+      "kind": "square",
+      "q": "cheesecake",
+      "alt": "Cheesecake with a caramelised top and cinnamon sticks, one slice cut away"
+    },
+    {
+      "key": "dish-peaches",
+      "kind": "square",
+      "q": "grilled peaches",
+      "alt": "Grilled peach halves with honey and chopped pistachios"
+    },
+    {
+      "key": "dish-oldfashioned",
+      "kind": "square",
+      "q": "whiskey cocktail",
+      "alt": "Hand holding a cut-glass tumbler of whisky by candlelight"
+    },
+    {
+      "key": "dish-wine",
+      "kind": "square",
+      "q": "red wine glass",
+      "alt": "Red wine being poured into a glass"
+    },
+    {
+      "key": "dish-spritz",
+      "kind": "square",
+      "q": "orange cocktail",
+      "alt": "Orange drink with an orange slice, oranges and leaves behind"
+    }
   ],
-  "video": { "key": "hero", "q": "fire grill", "alt": "Flames over a wood-fired grill" }
+  "video": {
+    "key": "hero",
+    "q": "fire grill",
+    "alt": "Pizza baking at the mouth of a brick wood-fired oven, logs burning behind"
+  }
 }

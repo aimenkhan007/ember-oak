@@ -1,8 +1,15 @@
 # Ember & Oak
 
+## Demo notes
+
+- **All content is fictional:** the restaurant, address, phone, staff, dishes and reviews are invented. Sample reviews are labelled as sample content.
+- **Every visitor is logged in as admin** in the Playground demo, so you can open the admin screens (Reservations, Email log, WooCommerce orders).
+- **Data resets when the tab closes.** Each Playground visit is a fresh, private copy of the site.
+- **Payments are "Pay at pickup" only.** There are no card fields and no payment is taken. Gift cards use demo codes with no value.
+- **Emails are disabled.** Nothing is sent; every message is written to Reservations → Email log instead.
+
 **Demo restaurant, fictional brand.** A wood-fired restaurant website: a custom WordPress theme, WooCommerce
-pickup ordering (Pay at pickup, no payment taken) and a custom reservations plugin. The restaurant, address,
-phone, staff, dishes and reviews are invented. Sample reviews are labelled as sample content.
+pickup ordering and a custom reservations plugin.
 
 > Independent demo inspired by restaurant and e-commerce sites I have built. Fictional restaurant and data.
 
@@ -56,3 +63,7 @@ See [docs/REPORT.md](docs/REPORT.md) for real test counts, Lighthouse scores and
 - Playground runs PHP in WebAssembly with SQLite, so server response time is 1–2.5 s.
 - The public Playground site resets when the tab closes.
 - The static export is a read-only preview: ordering, booking, gift cards and enquiries link back to the Playground version.
+
+## License
+
+Code is released under the [MIT License](LICENSE). Photos and video are under the Pixabay Content License and are credited in [assets/credits.md](assets/credits.md). The fonts are under the SIL Open Font License (see the theme's `assets/fonts`).

@@ -20,7 +20,7 @@ $eo_story   = array(
 );
 ?>
 <section class="hero" data-hero aria-labelledby="hero-title">
-	<div class="hero__media">
+	<div class="hero__media" aria-hidden="true">
 		<?php
 		echo eo_img( // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 			'hero-poster',
@@ -131,8 +131,8 @@ $eo_story   = array(
 				<?php $eo_alt = eo_image_manifest()[ $eo_key ]['alt'] ?? ''; ?>
 				<li class="gallery__cell gallery__cell--<?php echo (int) $eo_i + 1; ?>">
 					<button class="gallery__item" type="button" data-lightbox-item data-full="<?php echo esc_url( eo_image_url( $eo_key, 1280 ) ); ?>" data-caption="<?php echo esc_attr( $eo_alt ); ?>">
-						<?php echo eo_img( $eo_key, array( 'sizes' => '(min-width: 900px) 33vw, 50vw', 'alt' => '' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
-						<span class="screen-reader-text"><?php echo esc_html( sprintf( /* translators: %s caption */ __( 'Open photo: %s', 'ember-oak' ), $eo_alt ) ); ?></span>
+						<?php echo eo_img( $eo_key, array( 'sizes' => '(min-width: 900px) 33vw, 50vw' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
+						<span class="screen-reader-text"><?php esc_html_e( '(opens larger view)', 'ember-oak' ); ?></span>
 					</button>
 				</li>
 			<?php endforeach; ?>

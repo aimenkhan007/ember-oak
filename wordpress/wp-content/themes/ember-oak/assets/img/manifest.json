@@ -1,371 +1,371 @@
 {
- "dining-1": {
-  "alt": "Empty dining room in warm low light with wooden tables",
-  "widths": [
-   480,
-   960,
-   1280
-  ],
-  "ratio": 1.5
- },
- "dining-2": {
-  "alt": "Candlelit table set for dinner",
-  "widths": [
-   480,
-   960,
-   1280
-  ],
-  "ratio": 1.5
- },
- "dining-3": {
-  "alt": "Moody bar counter glowing in the evening",
-  "widths": [
-   480,
-   960,
-   1080
-  ],
-  "ratio": 1.5
- },
- "kitchen-1": {
-  "alt": "Flames inside a wood-fired oven",
-  "widths": [
-   480,
-   960,
-   1280
-  ],
-  "ratio": 1.5
- },
- "kitchen-2": {
-  "alt": "Vegetables charring over a live fire",
-  "widths": [
-   480,
-   960,
-   1280
-  ],
-  "ratio": 1.5
- },
- "kitchen-3": {
-  "alt": "Hands finishing a plate in the kitchen",
-  "widths": [
-   480,
-   960,
-   1127
-  ],
-  "ratio": 1.5
- },
- "story-1": {
-  "alt": "Split oak logs stacked and drying",
-  "widths": [
-   480,
-   960,
-   1280
-  ],
-  "ratio": 1.6
- },
- "story-2": {
-  "alt": "Glowing embers close up",
-  "widths": [
-   480,
-   960,
-   1280
-  ],
-  "ratio": 1.6
- },
- "story-3": {
-  "alt": "A cast iron pan over heat",
-  "widths": [
-   480,
-   960,
-   1280
-  ],
-  "ratio": 1.6
- },
- "story-4": {
-  "alt": "A finished plated dish",
-  "widths": [
-   480,
-   960,
-   1280
-  ],
-  "ratio": 1.6
- },
- "events": {
-  "alt": "A long table set for a private dinner",
-  "widths": [
-   480,
-   960,
-   1280
-  ],
-  "ratio": 1.6
- },
- "giftcard": {
-  "alt": "A gift wrapped with ribbon",
-  "widths": [
-   480,
-   960,
-   1139
-  ],
-  "ratio": 1.6
- },
- "dish-burrata": {
-  "alt": "Burrata & Fire-Blistered Tomatoes, plated",
-  "widths": [
-   400,
-   640,
-   800
-  ],
-  "ratio": 1
- },
- "dish-octopus": {
-  "alt": "Charred Octopus, Smoked Paprika, plated",
-  "widths": [
-   400,
-   640,
-   800
-  ],
-  "ratio": 1
- },
- "dish-flatbread": {
-  "alt": "Oak Flatbread & Smoked Chickpea Dip, plated",
-  "widths": [
-   400,
-   640,
-   800
-  ],
-  "ratio": 1
- },
- "dish-cauliflower": {
-  "alt": "Ember-Charred Vegetables, plated",
-  "widths": [
-   400,
-   640,
-   800
-  ],
-  "ratio": 1
- },
- "dish-prawns": {
-  "alt": "Flame-Grilled Chilli Prawns, plated",
-  "widths": [
-   400,
-   640,
-   800
-  ],
-  "ratio": 1
- },
- "dish-bruschetta": {
-  "alt": "Wood-Oven Bruschetta, plated",
-  "widths": [
-   400,
-   640,
-   800
-  ],
-  "ratio": 1
- },
- "dish-ribeye": {
-  "alt": "Oak-Grilled Ribeye, Sliced, plated",
-  "widths": [
-   400,
-   640,
-   800
-  ],
-  "ratio": 1
- },
- "dish-margherita": {
-  "alt": "Wood-Fired Margherita, plated",
-  "widths": [
-   400,
-   640,
-   800
-  ],
-  "ratio": 1
- },
- "dish-diavola": {
-  "alt": "Ember Diavola, plated",
-  "widths": [
-   400,
-   640,
-   800
-  ],
-  "ratio": 1
- },
- "dish-bream": {
-  "alt": "Whole Roasted Sea Bream, plated",
-  "widths": [
-   400,
-   640,
-   792
-  ],
-  "ratio": 1
- },
- "dish-lamb": {
-  "alt": "Lamb Chops, Salsa Verde, plated",
-  "widths": [
-   400,
-   640,
-   720
-  ],
-  "ratio": 1
- },
- "dish-risotto": {
-  "alt": "Wild Mushroom Risotto, plated",
-  "widths": [
-   400,
-   640,
-   800
-  ],
-  "ratio": 1
- },
- "dish-chicken": {
-  "alt": "Fire-Roasted Chicken Thighs, plated",
-  "widths": [
-   400,
-   640,
-   800
-  ],
-  "ratio": 1
- },
- "dish-aubergine": {
-  "alt": "Coal-Roasted Aubergine, plated",
-  "widths": [
-   400,
-   640,
-   800
-  ],
-  "ratio": 1
- },
- "dish-ribs": {
-  "alt": "Slow-Smoked Pork Ribs, plated",
-  "widths": [
-   400,
-   640,
-   800
-  ],
-  "ratio": 1
- },
- "dish-salmon": {
-  "alt": "Cedar-Smoked Salmon, plated",
-  "widths": [
-   400,
-   640,
-   800
-  ],
-  "ratio": 1
- },
- "dish-potatoes": {
-  "alt": "Rosemary Crisp Potatoes, plated",
-  "widths": [
-   400,
-   640,
-   800
-  ],
-  "ratio": 1
- },
- "dish-corn": {
-  "alt": "Charred Corn, Chilli Butter, plated",
-  "widths": [
-   400,
-   640,
-   800
-  ],
-  "ratio": 1
- },
- "dish-greens": {
-  "alt": "Pan of Charred Greens, plated",
-  "widths": [
-   400,
-   640,
-   800
-  ],
-  "ratio": 1
- },
- "dish-bread": {
-  "alt": "Ember Sourdough & Cultured Butter, plated",
-  "widths": [
-   400,
-   640,
-   791
-  ],
-  "ratio": 1
- },
- "dish-carrots": {
-  "alt": "Roasted Heritage Carrots, plated",
-  "widths": [
-   400,
-   640,
-   800
-  ],
-  "ratio": 1
- },
- "dish-chocolate": {
-  "alt": "Dark Chocolate & Smoked Salt Pot, plated",
-  "widths": [
-   400,
-   640,
-   800
-  ],
-  "ratio": 1
- },
- "dish-tart": {
-  "alt": "Raspberry Tart, plated",
-  "widths": [
-   400,
-   640,
-   800
-  ],
-  "ratio": 1
- },
- "dish-cheesecake": {
-  "alt": "Burnt Basque Cheesecake, plated",
-  "widths": [
-   400,
-   640,
-   800
-  ],
-  "ratio": 1
- },
- "dish-peaches": {
-  "alt": "Grilled Peaches, Honey & Pistachio, plated",
-  "widths": [
-   400,
-   640,
-   800
-  ],
-  "ratio": 1
- },
- "dish-oldfashioned": {
-  "alt": "Smoked Oak Old Fashioned, plated",
-  "widths": [
-   400,
-   640,
-   800
-  ],
-  "ratio": 1
- },
- "dish-wine": {
-  "alt": "House Red, by the Glass, plated",
-  "widths": [
-   400,
-   640,
-   800
-  ],
-  "ratio": 1
- },
- "dish-spritz": {
-  "alt": "Blood Orange Spritz (alcohol-free), plated",
-  "widths": [
-   400,
-   640,
-   800
-  ],
-  "ratio": 1
- },
- "hero-poster": {
-  "alt": "Flames over a wood-fired grill",
-  "widths": [
-   640,
-   1280,
-   1920
-  ],
-  "ratio": 1.7777777777777777
- }
+  "dining-1": {
+    "alt": "Long wooden bar counter under low copper pendant lights",
+    "widths": [
+      480,
+      960,
+      1280
+    ],
+    "ratio": 1.5
+  },
+  "dining-2": {
+    "alt": "Crystal wine glass and folded napkin on a red tablecloth, candles glowing behind",
+    "widths": [
+      480,
+      960,
+      1280
+    ],
+    "ratio": 1.5
+  },
+  "dining-3": {
+    "alt": "Warmly lit restaurant floor with an open kitchen counter in the evening",
+    "widths": [
+      480,
+      960,
+      1080
+    ],
+    "ratio": 1.5
+  },
+  "kitchen-1": {
+    "alt": "Pizza on an iron pan in front of burning logs in a wood-fired oven",
+    "widths": [
+      480,
+      960,
+      1280
+    ],
+    "ratio": 1.5
+  },
+  "kitchen-2": {
+    "alt": "Two halved onions charring on a grill over glowing coals",
+    "widths": [
+      480,
+      960,
+      1280
+    ],
+    "ratio": 1.5
+  },
+  "kitchen-3": {
+    "alt": "Chef's hands finishing a row of small plates at the pass",
+    "widths": [
+      480,
+      960,
+      1127
+    ],
+    "ratio": 1.5
+  },
+  "story-1": {
+    "alt": "Stacked split oak logs, cut ends facing out",
+    "widths": [
+      480,
+      960,
+      1280
+    ],
+    "ratio": 1.6
+  },
+  "story-2": {
+    "alt": "Glowing orange embers and charred logs in a fire pit",
+    "widths": [
+      480,
+      960,
+      1280
+    ],
+    "ratio": 1.6
+  },
+  "story-3": {
+    "alt": "Two steaks with rosemary sprigs searing in a dark pan",
+    "widths": [
+      480,
+      960,
+      1280
+    ],
+    "ratio": 1.6
+  },
+  "story-4": {
+    "alt": "Green tagliatelle tossed with nuts in a black pan",
+    "widths": [
+      480,
+      960,
+      1280
+    ],
+    "ratio": 1.6
+  },
+  "events": {
+    "alt": "Long candlelit dinner table set with glasses and plates in a wood-panelled room",
+    "widths": [
+      480,
+      960,
+      1280
+    ],
+    "ratio": 1.6
+  },
+  "giftcard": {
+    "alt": "Black gift box tied with a teal ribbon on a wooden table",
+    "widths": [
+      480,
+      960,
+      1139
+    ],
+    "ratio": 1.6
+  },
+  "dish-burrata": {
+    "alt": "Burrata on sliced red, yellow and green tomatoes with basil",
+    "widths": [
+      400,
+      640,
+      800
+    ],
+    "ratio": 1
+  },
+  "dish-octopus": {
+    "alt": "Charred octopus tentacle with lemon wedges and parsley",
+    "widths": [
+      400,
+      640,
+      800
+    ],
+    "ratio": 1
+  },
+  "dish-flatbread": {
+    "alt": "Folded flatbread beside a bowl of chickpea dip topped with olives",
+    "widths": [
+      400,
+      640,
+      800
+    ],
+    "ratio": 1
+  },
+  "dish-cauliflower": {
+    "alt": "Charred onions, peppers and cauliflower on a grill",
+    "widths": [
+      400,
+      640,
+      800
+    ],
+    "ratio": 1
+  },
+  "dish-prawns": {
+    "alt": "Whole grilled prawns with blackened shells",
+    "widths": [
+      400,
+      640,
+      800
+    ],
+    "ratio": 1
+  },
+  "dish-bruschetta": {
+    "alt": "Toasted bread topped with diced tomato, feta and thyme",
+    "widths": [
+      400,
+      640,
+      800
+    ],
+    "ratio": 1
+  },
+  "dish-ribeye": {
+    "alt": "Sliced pink steak with grilled green beans",
+    "widths": [
+      400,
+      640,
+      800
+    ],
+    "ratio": 1
+  },
+  "dish-margherita": {
+    "alt": "Margherita pizza with tomato, mozzarella and basil on a wooden board",
+    "widths": [
+      400,
+      640,
+      800
+    ],
+    "ratio": 1
+  },
+  "dish-diavola": {
+    "alt": "Spicy salami pizza with basil on a metal pizza peel",
+    "widths": [
+      400,
+      640,
+      800
+    ],
+    "ratio": 1
+  },
+  "dish-bream": {
+    "alt": "Whole grilled sea bream with lemon, parsley and red onion",
+    "widths": [
+      400,
+      640,
+      792
+    ],
+    "ratio": 1
+  },
+  "dish-lamb": {
+    "alt": "Grilled chops topped with herb butter, with potatoes and salad",
+    "widths": [
+      400,
+      640,
+      720
+    ],
+    "ratio": 1
+  },
+  "dish-risotto": {
+    "alt": "Creamy risotto with sliced wild mushrooms",
+    "widths": [
+      400,
+      640,
+      800
+    ],
+    "ratio": 1
+  },
+  "dish-chicken": {
+    "alt": "Two blackened roast chicken pieces on flatbread",
+    "widths": [
+      400,
+      640,
+      800
+    ],
+    "ratio": 1
+  },
+  "dish-aubergine": {
+    "alt": "Whole aubergine with dark grill marks over the fire",
+    "widths": [
+      400,
+      640,
+      800
+    ],
+    "ratio": 1
+  },
+  "dish-ribs": {
+    "alt": "Glazed smoked pork ribs with fresh herbs",
+    "widths": [
+      400,
+      640,
+      800
+    ],
+    "ratio": 1
+  },
+  "dish-salmon": {
+    "alt": "Thick salmon steak with a smoky charred top",
+    "widths": [
+      400,
+      640,
+      800
+    ],
+    "ratio": 1
+  },
+  "dish-potatoes": {
+    "alt": "Golden crisp potatoes tossed with rosemary",
+    "widths": [
+      400,
+      640,
+      800
+    ],
+    "ratio": 1
+  },
+  "dish-corn": {
+    "alt": "Corn cobs charred black in places",
+    "widths": [
+      400,
+      640,
+      800
+    ],
+    "ratio": 1
+  },
+  "dish-greens": {
+    "alt": "Pan of charred green peppers, broccoli, courgette and red pepper",
+    "widths": [
+      400,
+      640,
+      800
+    ],
+    "ratio": 1
+  },
+  "dish-bread": {
+    "alt": "Cut loaf of sourdough showing an open crumb",
+    "widths": [
+      400,
+      640,
+      791
+    ],
+    "ratio": 1
+  },
+  "dish-carrots": {
+    "alt": "Roasted orange and purple carrots with dill on a white plate",
+    "widths": [
+      400,
+      640,
+      800
+    ],
+    "ratio": 1
+  },
+  "dish-chocolate": {
+    "alt": "Dark chocolate pot topped with flakes of salt",
+    "widths": [
+      400,
+      640,
+      800
+    ],
+    "ratio": 1
+  },
+  "dish-tart": {
+    "alt": "Tart filled with custard, topped with raspberries and whipped cream",
+    "widths": [
+      400,
+      640,
+      800
+    ],
+    "ratio": 1
+  },
+  "dish-cheesecake": {
+    "alt": "Cheesecake with a caramelised top and cinnamon sticks, one slice cut away",
+    "widths": [
+      400,
+      640,
+      800
+    ],
+    "ratio": 1
+  },
+  "dish-peaches": {
+    "alt": "Grilled peach halves with honey and chopped pistachios",
+    "widths": [
+      400,
+      640,
+      800
+    ],
+    "ratio": 1
+  },
+  "dish-oldfashioned": {
+    "alt": "Hand holding a cut-glass tumbler of whisky by candlelight",
+    "widths": [
+      400,
+      640,
+      800
+    ],
+    "ratio": 1
+  },
+  "dish-wine": {
+    "alt": "Red wine being poured into a glass",
+    "widths": [
+      400,
+      640,
+      800
+    ],
+    "ratio": 1
+  },
+  "dish-spritz": {
+    "alt": "Orange drink with an orange slice, oranges and leaves behind",
+    "widths": [
+      400,
+      640,
+      800
+    ],
+    "ratio": 1
+  },
+  "hero-poster": {
+    "alt": "Pizza baking at the mouth of a brick wood-fired oven, logs burning behind",
+    "widths": [
+      640,
+      1280,
+      1920
+    ],
+    "ratio": 1.7777777777777777
+  }
 }

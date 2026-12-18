@@ -13,7 +13,7 @@ $eo_has_m = $eo_d['modifiers']['spice'] || $eo_d['modifiers']['addons'];
 ?>
 <article class="dish-card" data-dish data-dish-id="<?php echo (int) $eo_d['id']; ?>" data-course="<?php echo esc_attr( $eo_d['course'] ); ?>" data-diet="<?php echo esc_attr( implode( ' ', array_keys( $eo_d['dietary'] ) ) ); ?>">
 	<div class="dish-card__media">
-		<?php echo eo_img( $eo_d['image'], array( 'sizes' => $args['sizes'] ?? '(min-width: 1100px) 360px, (min-width: 640px) 45vw, 92vw', 'alt' => '' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
+		<?php echo eo_img( $eo_d['image'], array( 'sizes' => $args['sizes'] ?? '(min-width: 1100px) 360px, (min-width: 640px) 45vw, 92vw' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
 		<?php if ( $eo_d['spice'] ) : ?>
 			<span class="dish-card__badge"><?php echo eo_spice_badge( $eo_d['spice'] ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
 		<?php endif; ?>

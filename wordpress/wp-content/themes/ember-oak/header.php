@@ -25,7 +25,7 @@ $eo_cart_count = ( function_exists( 'WC' ) && WC()->cart ) ? WC()->cart->get_car
 <header class="site-header" data-header>
 	<div class="site-header__inner container">
 		<a class="brand" href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home">
-			<span class="brand__word">Ember</span> <span class="brand__amp" aria-hidden="true">&amp;</span><span class="screen-reader-text">and</span> <span class="brand__word">Oak</span>
+			<span class="brand__word">Ember</span> <span class="brand__amp">&amp;</span> <span class="brand__word">Oak</span>
 		</a>
 		<nav class="nav-primary" aria-label="<?php esc_attr_e( 'Primary', 'ember-oak' ); ?>">
 			<?php eo_nav( 'primary', 'nav-list' ); ?>

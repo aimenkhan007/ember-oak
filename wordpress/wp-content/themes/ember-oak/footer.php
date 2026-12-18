@@ -11,7 +11,7 @@
 <footer class="site-footer">
 	<div class="container site-footer__grid">
 		<div class="site-footer__brand">
-			<p class="brand brand--footer"><span>Ember</span> <span class="brand__amp" aria-hidden="true">&amp;</span><span class="screen-reader-text">and</span> <span>Oak</span></p>
+			<p class="brand brand--footer"><span>Ember</span> <span class="brand__amp">&amp;</span> <span>Oak</span></p>
 			<p><?php esc_html_e( 'A wood-fired kitchen and bar. Everything here is cooked over oak.', 'ember-oak' ); ?></p>
 			<?php eo_demo_notice( __( 'No payments, no real bookings, no emails sent. Reviews are sample content.', 'ember-oak' ) ); ?>
 		</div>

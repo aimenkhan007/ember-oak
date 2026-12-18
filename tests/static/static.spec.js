@@ -43,3 +43,18 @@ test('static: axe on home and menu', async ({ page }) => {
     expect(r.violations.map((v) => v.id)).toEqual([]);
   }
 });
+
+test('static: no encoded ampersands in text and the brand reads "Ember & Oak"', async ({ page }) => {
+  for (const p of ['/', '/menu/', '/about/']) {
+    await page.goto(p);
+    const brand = await page.locator('.brand').first().evaluate((e) => e.textContent.replace(/\s+/g, ' ').trim());
+    expect(brand).toBe('Ember & Oak');
+    const bad = await page.evaluate(() => {
+      const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, { acceptNode: (n) => (n.parentElement?.closest('script, style, template') ? 2 : 1) });
+      const hits = [];
+      for (let n = w.nextNode(); n; n = w.nextNode()) if (/&amp;|&and\b|&#0?38;/.test(n.nodeValue)) hits.push(n.nodeValue.trim());
+      return hits;
+    });
+    expect(bad).toEqual([]);
+  }
+});

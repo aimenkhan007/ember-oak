@@ -17,7 +17,7 @@ while ( have_posts() ) :
 		<?php eo_breadcrumbs(); ?>
 		<div class="dish-single__grid">
 			<div class="dish-single__media">
-				<?php echo eo_img( $eo_dish['image'], array( 'sizes' => '(min-width: 900px) 50vw, 100vw', 'loading' => 'eager', 'fetchpriority' => 'high', 'alt' => $eo_dish['name'] . ', plated' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
+				<?php echo eo_img( $eo_dish['image'], array( 'sizes' => '(min-width: 900px) 50vw, 100vw', 'loading' => 'eager', 'fetchpriority' => 'high' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
 			</div>
 			<div class="dish-single__body">
 				<?php get_template_part( 'template-parts/dish-detail', null, array( 'dish' => $eo_dish, 'heading' => 'h1' ) ); ?>
