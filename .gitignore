@@ -29,3 +29,4 @@ tools/
 # Full Lighthouse reports (summaries are committed)
 docs/lighthouse/*/*-mobile.json
 docs/lighthouse/*/*-desktop.json
+static-export-pages/

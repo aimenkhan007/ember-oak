@@ -11,6 +11,8 @@ phone, staff, dishes and reviews are invented. Sample reviews are labelled as sa
 - **In the browser (WordPress Playground):**
   <https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/aimenkhan007/ember-oak/main/blueprint.json>
   It installs WooCommerce, the theme and both plugins from this repo, then seeds the demo content. The first load takes a minute or two.
+- **Static preview (GitHub Pages):** <https://aimenkhan007.github.io/ember-oak/>
+  This is a read-only copy: menu, dishes and pages work, while ordering, booking, gift cards and enquiries link to the Playground version.
 - **Locally:** `pnpm install && pnpm serve` opens <http://127.0.0.1:9400> (Playground CLI, no LocalWP, MySQL or PHP install needed). Admin login: `admin` / `password`.
 
 ## What's inside

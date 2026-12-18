@@ -36,13 +36,15 @@ function collect(html, fromCss = false) {
   return found;
 }
 
+// Hosting under a subpath (GitHub Pages project site): STATIC_BASE_PATH=/ember-oak.
+const BASE_PATH = (process.env.STATIC_BASE_PATH || '').replace(/\/$/, '');
 // Canonical, og:url and sitemap need absolute URLs: set STATIC_SITE_URL to the host the export is deployed to.
 const SITE = (process.env.STATIC_SITE_URL || '').replace(/\/$/, '');
 function rewrite(text) {
   if (SITE) {
     text = text.replace(new RegExp(`(<link rel="canonical" href="|<meta property="og:(?:url|image)" content="|<meta name="twitter:image" content=")${origin.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`, 'g'), `$1${SITE}`);
   }
-  return text.split(origin).join('').split(escapedOrigin).join('');
+  return text.split(origin).join(BASE_PATH).split(escapedOrigin).join(BASE_PATH.replace(/\//g, '\\/'));
 }
 
 function queue(raw, from) {

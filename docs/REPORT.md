@@ -12,7 +12,21 @@ All numbers below come from real runs on 2026-12-18. The machine was macOS arm64
 | Public Playground | `blueprint.json` (installs from this GitHub repo via `git:directory`) | Booted with the Playground CLI from GitHub `main`; 24 of 25 e2e tests pass, 1 skipped (needs test mode). **Not tested at playground.wordpress.net in a real browser tab** |
 | Static export | `pnpm export:static` then `pnpm serve:static` (port 9500) | 36 read-only pages; menu filters and the dish modal work; ordering, booking and forms link to the Playground version |
 
-No deploy was made. GitHub Pages and other hosting are not enabled.
+The static export is published on **GitHub Pages: <https://aimenkhan007.github.io/ember-oak/>**, served from the `gh-pages` branch.
+After deploy, a browser check found:
+
+- 8 pages loaded with 0 failed requests and 0 console errors.
+- The dish modal opens.
+- The hero video loads from Pages.
+- Unknown paths return the theme's 404 page.
+
+To redeploy:
+
+1. Run `pnpm serve`.
+2. Run `STATIC_BASE_PATH=/ember-oak STATIC_SITE_URL=https://aimenkhan007.github.io/ember-oak node scripts/export-static.mjs http://127.0.0.1:9400 static-export-pages`.
+3. Commit the folder's contents (plus `.nojekyll`) to `gh-pages` and push.
+
+Lighthouse was run on the local static server, not on Pages.
 
 ## Test results
 
