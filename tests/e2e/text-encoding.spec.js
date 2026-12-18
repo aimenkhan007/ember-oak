@@ -41,6 +41,7 @@ for (const path of ['/', '/menu/', '/order/', '/dish/cedar-smoked-salmon/', '/ab
     const problems = await page.evaluate(() => [...document.querySelectorAll('img')].flatMap((img) => {
       const alt = img.getAttribute('alt');
       if (img.closest('dialog:not([open])')) return []; // not rendered until opened
+      if (img.closest('#wpadminbar')) return []; // WordPress core admin bar (logged-in visitors), not theme content
       const decorative = !!img.closest('[aria-hidden="true"], .cart-line__img');
       if (alt === null) return [`missing alt: ${img.currentSrc || img.src}`];
       if (!decorative && alt.trim().length < 8) return [`empty or too short alt on content image: ${img.src}`];

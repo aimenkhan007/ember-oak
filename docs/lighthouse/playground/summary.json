@@ -2,40 +2,34 @@
   {
     "page": "home",
     "formFactor": "mobile",
-    "performance": 94,
+    "performance": 97,
     "accessibility": 100,
     "bestPractices": 100,
-    "seo": 92,
-    "lcp": "2.4 s",
+    "seo": 100,
+    "lcp": "2.3 s",
     "cls": "0",
-    "tbt": "70 ms",
+    "tbt": "20 ms",
     "fcp": "1.4 s",
-    "ttfb": "Root document took 2,380 ms",
+    "ttfb": "Root document took 1,160 ms",
     "failing": [
-      "speed-index",
-      "max-potential-fid",
       "server-response-time",
-      "interactive",
       "total-byte-weight",
       "unused-css-rules",
       "unused-javascript",
-      "robots-txt",
-      "llms-txt",
-      "ard-schema",
       "document-latency-insight",
+      "forced-reflow-insight",
       "image-delivery-insight",
-      "lcp-breakdown-insight",
       "network-dependency-tree-insight",
       "render-blocking-insight"
     ],
     "lighthouseVersion": "13.9.0",
-    "fetchTime": "2026-12-18T12:00:07.573Z",
+    "fetchTime": "2026-12-18T19:49:47.970Z",
     "runs": 3
   },
   {
     "page": "home",
     "formFactor": "desktop",
-    "performance": 98,
+    "performance": 100,
     "accessibility": 100,
     "bestPractices": 100,
     "seo": 100,
@@ -43,9 +37,8 @@
     "cls": "0",
     "tbt": "0 ms",
     "fcp": "0.3 s",
-    "ttfb": "Root document took 2,250 ms",
+    "ttfb": "Root document took 1,160 ms",
     "failing": [
-      "speed-index",
       "server-response-time",
       "total-byte-weight",
       "unused-css-rules",
@@ -56,21 +49,21 @@
       "render-blocking-insight"
     ],
     "lighthouseVersion": "13.9.0",
-    "fetchTime": "2026-12-18T12:00:57.628Z",
+    "fetchTime": "2026-12-18T19:50:22.592Z",
     "runs": 3
   },
   {
     "page": "menu",
     "formFactor": "mobile",
-    "performance": 92,
+    "performance": 91,
     "accessibility": 100,
     "bestPractices": 100,
     "seo": 100,
-    "lcp": "3.2 s",
+    "lcp": "3.3 s",
     "cls": "0",
     "tbt": "0 ms",
     "fcp": "1.7 s",
-    "ttfb": "Root document took 1,480 ms",
+    "ttfb": "Root document took 1,220 ms",
     "failing": [
       "largest-contentful-paint",
       "server-response-time",
@@ -81,7 +74,7 @@
       "render-blocking-insight"
     ],
     "lighthouseVersion": "13.9.0",
-    "fetchTime": "2026-12-18T12:01:46.720Z",
+    "fetchTime": "2026-12-18T19:51:19.847Z",
     "runs": 3
   },
   {
@@ -94,8 +87,8 @@
     "lcp": "0.8 s",
     "cls": "0",
     "tbt": "0 ms",
-    "fcp": "0.3 s",
-    "ttfb": "Root document took 1,380 ms",
+    "fcp": "0.4 s",
+    "ttfb": "Root document took 1,180 ms",
     "failing": [
       "server-response-time",
       "unused-css-rules",
@@ -105,7 +98,7 @@
       "render-blocking-insight"
     ],
     "lighthouseVersion": "13.9.0",
-    "fetchTime": "2026-12-18T12:01:58.990Z",
+    "fetchTime": "2026-12-18T19:51:41.242Z",
     "runs": 3
   },
   {
@@ -119,7 +112,7 @@
     "cls": "0",
     "tbt": "0 ms",
     "fcp": "1.1 s",
-    "ttfb": "Root document took 1,320 ms",
+    "ttfb": "Root document took 1,120 ms",
     "failing": [
       "server-response-time",
       "unused-css-rules",
@@ -128,7 +121,7 @@
       "render-blocking-insight"
     ],
     "lighthouseVersion": "13.9.0",
-    "fetchTime": "2026-12-18T12:02:51.239Z",
+    "fetchTime": "2026-12-18T19:52:15.141Z",
     "runs": 3
   },
   {
@@ -142,7 +135,7 @@
     "cls": "0.002",
     "tbt": "0 ms",
     "fcp": "0.3 s",
-    "ttfb": "Root document took 1,320 ms",
+    "ttfb": "Root document took 1,090 ms",
     "failing": [
       "server-response-time",
       "unused-css-rules",
@@ -151,7 +144,7 @@
       "render-blocking-insight"
     ],
     "lighthouseVersion": "13.9.0",
-    "fetchTime": "2026-12-18T12:03:27.602Z",
+    "fetchTime": "2026-12-18T19:52:49.269Z",
     "runs": 3
   }
 ]
