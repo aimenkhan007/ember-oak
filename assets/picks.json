@@ -1,0 +1,16 @@
+{
+  "_note": "Chosen by visual review of the contact sheets against the guide rules: no faces, no logos/brands, no text, warm dark look. Hands only where people appear.",
+  "picks": {
+    "dining-1": 1, "dining-2": 5, "dining-3": 2,
+    "kitchen-1": 6, "kitchen-2": 3, "kitchen-3": 1,
+    "story-1": 3, "story-2": 4, "story-3": 2, "story-4": 3,
+    "events": 2, "giftcard": 1,
+    "dish-burrata": 2, "dish-octopus": 1, "dish-flatbread": 5, "dish-cauliflower": 5, "dish-prawns": 6, "dish-bruschetta": 1,
+    "dish-ribeye": 4, "dish-margherita": 4, "dish-diavola": 2, "dish-bream": 2, "dish-lamb": 1, "dish-risotto": 2,
+    "dish-chicken": 4, "dish-aubergine": 4, "dish-ribs": 3, "dish-salmon": 3,
+    "dish-potatoes": 3, "dish-corn": 2, "dish-greens": 2, "dish-bread": 1, "dish-carrots": 2,
+    "dish-chocolate": 1, "dish-tart": 1, "dish-cheesecake": 2, "dish-peaches": 1,
+    "dish-oldfashioned": 6, "dish-wine": 5, "dish-spritz": 1,
+    "hero": 1
+  }
+}

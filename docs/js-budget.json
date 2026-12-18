@@ -1,0 +1,95 @@
+{
+  "home": {
+    "initialGzip": 5785,
+    "totalGzip": 57776,
+    "files": [
+      {
+        "file": "main.js",
+        "gzip": 1390,
+        "loadedLater": false
+      },
+      {
+        "file": "chunks/dialog-CL_ADIVw.js",
+        "gzip": 748,
+        "loadedLater": false
+      },
+      {
+        "file": "chunks/cart-CbdVvHlp.js",
+        "gzip": 1118,
+        "loadedLater": false
+      },
+      {
+        "file": "home.js",
+        "gzip": 2529,
+        "loadedLater": false
+      },
+      {
+        "file": "chunks/embers-DZ-J43fq.js",
+        "gzip": 886,
+        "loadedLater": true
+      },
+      {
+        "file": "chunks/gsap-CUOkBPRd.js",
+        "gzip": 27164,
+        "loadedLater": true
+      },
+      {
+        "file": "chunks/ScrollTrigger-eZAMwGdV.js",
+        "gzip": 17383,
+        "loadedLater": true
+      },
+      {
+        "file": "chunks/lenis-gIWqOYTZ.js",
+        "gzip": 6558,
+        "loadedLater": true
+      }
+    ]
+  },
+  "menu": {
+    "initialGzip": 4537,
+    "totalGzip": 4537,
+    "files": [
+      {
+        "file": "main.js",
+        "gzip": 1390,
+        "loadedLater": false
+      },
+      {
+        "file": "chunks/dialog-CL_ADIVw.js",
+        "gzip": 748,
+        "loadedLater": false
+      },
+      {
+        "file": "chunks/cart-CbdVvHlp.js",
+        "gzip": 1118,
+        "loadedLater": false
+      },
+      {
+        "file": "menu.js",
+        "gzip": 1281,
+        "loadedLater": false
+      }
+    ]
+  },
+  "other": {
+    "initialGzip": 3256,
+    "totalGzip": 3256,
+    "files": [
+      {
+        "file": "main.js",
+        "gzip": 1390,
+        "loadedLater": false
+      },
+      {
+        "file": "chunks/dialog-CL_ADIVw.js",
+        "gzip": 748,
+        "loadedLater": false
+      },
+      {
+        "file": "chunks/cart-CbdVvHlp.js",
+        "gzip": 1118,
+        "loadedLater": false
+      }
+    ]
+  }
+}

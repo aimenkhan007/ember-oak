@@ -1,0 +1,371 @@
+{
+ "dining-1": {
+  "alt": "Empty dining room in warm low light with wooden tables",
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "ratio": 1.5
+ },
+ "dining-2": {
+  "alt": "Candlelit table set for dinner",
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "ratio": 1.5
+ },
+ "dining-3": {
+  "alt": "Moody bar counter glowing in the evening",
+  "widths": [
+   480,
+   960,
+   1080
+  ],
+  "ratio": 1.5
+ },
+ "kitchen-1": {
+  "alt": "Flames inside a wood-fired oven",
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "ratio": 1.5
+ },
+ "kitchen-2": {
+  "alt": "Vegetables charring over a live fire",
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "ratio": 1.5
+ },
+ "kitchen-3": {
+  "alt": "Hands finishing a plate in the kitchen",
+  "widths": [
+   480,
+   960,
+   1127
+  ],
+  "ratio": 1.5
+ },
+ "story-1": {
+  "alt": "Split oak logs stacked and drying",
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "ratio": 1.6
+ },
+ "story-2": {
+  "alt": "Glowing embers close up",
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "ratio": 1.6
+ },
+ "story-3": {
+  "alt": "A cast iron pan over heat",
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "ratio": 1.6
+ },
+ "story-4": {
+  "alt": "A finished plated dish",
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "ratio": 1.6
+ },
+ "events": {
+  "alt": "A long table set for a private dinner",
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "ratio": 1.6
+ },
+ "giftcard": {
+  "alt": "A gift wrapped with ribbon",
+  "widths": [
+   480,
+   960,
+   1139
+  ],
+  "ratio": 1.6
+ },
+ "dish-burrata": {
+  "alt": "Burrata & Fire-Blistered Tomatoes, plated",
+  "widths": [
+   400,
+   640,
+   800
+  ],
+  "ratio": 1
+ },
+ "dish-octopus": {
+  "alt": "Charred Octopus, Smoked Paprika, plated",
+  "widths": [
+   400,
+   640,
+   800
+  ],
+  "ratio": 1
+ },
+ "dish-flatbread": {
+  "alt": "Oak Flatbread & Smoked Chickpea Dip, plated",
+  "widths": [
+   400,
+   640,
+   800
+  ],
+  "ratio": 1
+ },
+ "dish-cauliflower": {
+  "alt": "Ember-Charred Vegetables, plated",
+  "widths": [
+   400,
+   640,
+   800
+  ],
+  "ratio": 1
+ },
+ "dish-prawns": {
+  "alt": "Flame-Grilled Chilli Prawns, plated",
+  "widths": [
+   400,
+   640,
+   800
+  ],
+  "ratio": 1
+ },
+ "dish-bruschetta": {
+  "alt": "Wood-Oven Bruschetta, plated",
+  "widths": [
+   400,
+   640,
+   800
+  ],
+  "ratio": 1
+ },
+ "dish-ribeye": {
+  "alt": "Oak-Grilled Ribeye, Sliced, plated",
+  "widths": [
+   400,
+   640,
+   800
+  ],
+  "ratio": 1
+ },
+ "dish-margherita": {
+  "alt": "Wood-Fired Margherita, plated",
+  "widths": [
+   400,
+   640,
+   800
+  ],
+  "ratio": 1
+ },
+ "dish-diavola": {
+  "alt": "Ember Diavola, plated",
+  "widths": [
+   400,
+   640,
+   800
+  ],
+  "ratio": 1
+ },
+ "dish-bream": {
+  "alt": "Whole Roasted Sea Bream, plated",
+  "widths": [
+   400,
+   640,
+   792
+  ],
+  "ratio": 1
+ },
+ "dish-lamb": {
+  "alt": "Lamb Chops, Salsa Verde, plated",
+  "widths": [
+   400,
+   640,
+   720
+  ],
+  "ratio": 1
+ },
+ "dish-risotto": {
+  "alt": "Wild Mushroom Risotto, plated",
+  "widths": [
+   400,
+   640,
+   800
+  ],
+  "ratio": 1
+ },
+ "dish-chicken": {
+  "alt": "Fire-Roasted Chicken Thighs, plated",
+  "widths": [
+   400,
+   640,
+   800
+  ],
+  "ratio": 1
+ },
+ "dish-aubergine": {
+  "alt": "Coal-Roasted Aubergine, plated",
+  "widths": [
+   400,
+   640,
+   800
+  ],
+  "ratio": 1
+ },
+ "dish-ribs": {
+  "alt": "Slow-Smoked Pork Ribs, plated",
+  "widths": [
+   400,
+   640,
+   800
+  ],
+  "ratio": 1
+ },
+ "dish-salmon": {
+  "alt": "Cedar-Smoked Salmon, plated",
+  "widths": [
+   400,
+   640,
+   800
+  ],
+  "ratio": 1
+ },
+ "dish-potatoes": {
+  "alt": "Rosemary Crisp Potatoes, plated",
+  "widths": [
+   400,
+   640,
+   800
+  ],
+  "ratio": 1
+ },
+ "dish-corn": {
+  "alt": "Charred Corn, Chilli Butter, plated",
+  "widths": [
+   400,
+   640,
+   800
+  ],
+  "ratio": 1
+ },
+ "dish-greens": {
+  "alt": "Pan of Charred Greens, plated",
+  "widths": [
+   400,
+   640,
+   800
+  ],
+  "ratio": 1
+ },
+ "dish-bread": {
+  "alt": "Ember Sourdough & Cultured Butter, plated",
+  "widths": [
+   400,
+   640,
+   791
+  ],
+  "ratio": 1
+ },
+ "dish-carrots": {
+  "alt": "Roasted Heritage Carrots, plated",
+  "widths": [
+   400,
+   640,
+   800
+  ],
+  "ratio": 1
+ },
+ "dish-chocolate": {
+  "alt": "Dark Chocolate & Smoked Salt Pot, plated",
+  "widths": [
+   400,
+   640,
+   800
+  ],
+  "ratio": 1
+ },
+ "dish-tart": {
+  "alt": "Raspberry Tart, plated",
+  "widths": [
+   400,
+   640,
+   800
+  ],
+  "ratio": 1
+ },
+ "dish-cheesecake": {
+  "alt": "Burnt Basque Cheesecake, plated",
+  "widths": [
+   400,
+   640,
+   800
+  ],
+  "ratio": 1
+ },
+ "dish-peaches": {
+  "alt": "Grilled Peaches, Honey & Pistachio, plated",
+  "widths": [
+   400,
+   640,
+   800
+  ],
+  "ratio": 1
+ },
+ "dish-oldfashioned": {
+  "alt": "Smoked Oak Old Fashioned, plated",
+  "widths": [
+   400,
+   640,
+   800
+  ],
+  "ratio": 1
+ },
+ "dish-wine": {
+  "alt": "House Red, by the Glass, plated",
+  "widths": [
+   400,
+   640,
+   800
+  ],
+  "ratio": 1
+ },
+ "dish-spritz": {
+  "alt": "Blood Orange Spritz (alcohol-free), plated",
+  "widths": [
+   400,
+   640,
+   800
+  ],
+  "ratio": 1
+ },
+ "hero-poster": {
+  "alt": "Flames over a wood-fired grill",
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "ratio": 1.7777777777777777
+ }
+}

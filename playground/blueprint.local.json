@@ -1,0 +1,15 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "meta": { "title": "Ember & Oak (local)", "description": "Local Playground CLI setup: theme and plugins are mounted from the repo. Demo restaurant, fictional brand.", "author": "Digital X" },
+  "landingPage": "/",
+  "preferredVersions": { "php": "8.3", "wp": "latest" },
+  "features": { "networking": true },
+  "steps": [
+    { "step": "installPlugin", "pluginData": { "resource": "wordpress.org/plugins", "slug": "woocommerce" }, "options": { "activate": true } },
+    { "step": "activatePlugin", "pluginPath": "eo-core/eo-core.php" },
+    { "step": "activatePlugin", "pluginPath": "eo-reservations/eo-reservations.php" },
+    { "step": "activateTheme", "themeFolderName": "ember-oak" },
+    { "step": "setSiteOptions", "options": { "eo_test_mode": "1" } },
+    { "step": "wp-cli", "command": "wp eo seed" }
+  ]
+}

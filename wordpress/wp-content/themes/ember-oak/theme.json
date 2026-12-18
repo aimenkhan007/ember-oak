@@ -1,0 +1,71 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": { "contentSize": "720px", "wideSize": "1240px" },
+    "color": {
+      "defaultPalette": false,
+      "defaultGradients": false,
+      "custom": false,
+      "palette": [
+        { "slug": "charcoal", "name": "Charcoal", "color": "#14110F" },
+        { "slug": "oak", "name": "Deep oak", "color": "#2A1D14" },
+        { "slug": "ember", "name": "Ember orange", "color": "#E4572E" },
+        { "slug": "gold", "name": "Warm gold", "color": "#D9A441" },
+        { "slug": "cream", "name": "Cream", "color": "#F3E9DC" }
+      ]
+    },
+    "typography": {
+      "defaultFontSizes": false,
+      "customFontSize": false,
+      "fluid": true,
+      "fontFamilies": [
+        {
+          "slug": "display",
+          "name": "DM Serif Display",
+          "fontFamily": "\"DM Serif Display\", Georgia, \"Times New Roman\", serif",
+          "fontFace": [
+            { "fontFamily": "DM Serif Display", "fontWeight": "400", "fontStyle": "normal", "fontDisplay": "swap", "src": ["file:./assets/fonts/dm-serif-display-latin-400.woff2"] }
+          ]
+        },
+        {
+          "slug": "body",
+          "name": "Manrope",
+          "fontFamily": "Manrope, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+          "fontFace": [
+            { "fontFamily": "Manrope", "fontWeight": "200 800", "fontStyle": "normal", "fontDisplay": "swap", "src": ["file:./assets/fonts/manrope-latin-wght.woff2"] }
+          ]
+        }
+      ],
+      "fontSizes": [
+        { "slug": "small", "name": "Small", "size": "0.875rem", "fluid": false },
+        { "slug": "medium", "name": "Medium", "size": "1.0625rem", "fluid": { "min": "1rem", "max": "1.125rem" } },
+        { "slug": "large", "name": "Large", "size": "1.5rem", "fluid": { "min": "1.25rem", "max": "1.75rem" } },
+        { "slug": "x-large", "name": "Extra large", "size": "2.5rem", "fluid": { "min": "1.875rem", "max": "3rem" } },
+        { "slug": "xx-large", "name": "Display", "size": "4.5rem", "fluid": { "min": "2.75rem", "max": "6rem" } }
+      ]
+    },
+    "spacing": {
+      "units": ["px", "rem", "%", "vw"],
+      "defaultSpacingSizes": false,
+      "spacingSizes": [
+        { "slug": "20", "name": "XS", "size": "clamp(0.5rem, 0.4rem + 0.5vw, 0.75rem)" },
+        { "slug": "30", "name": "S", "size": "clamp(0.75rem, 0.6rem + 0.75vw, 1.25rem)" },
+        { "slug": "40", "name": "M", "size": "clamp(1.25rem, 1rem + 1.25vw, 2rem)" },
+        { "slug": "50", "name": "L", "size": "clamp(2rem, 1.5rem + 2.5vw, 3.5rem)" },
+        { "slug": "60", "name": "XL", "size": "clamp(3rem, 2rem + 5vw, 6rem)" },
+        { "slug": "70", "name": "XXL", "size": "clamp(4rem, 2.5rem + 7.5vw, 9rem)" }
+      ]
+    }
+  },
+  "styles": {
+    "color": { "background": "var(--wp--preset--color--charcoal)", "text": "var(--wp--preset--color--cream)" },
+    "typography": { "fontFamily": "var(--wp--preset--font-family--body)", "fontSize": "var(--wp--preset--font-size--medium)", "lineHeight": "1.65" },
+    "elements": {
+      "heading": { "typography": { "fontFamily": "var(--wp--preset--font-family--display)", "fontWeight": "400", "lineHeight": "1.08" } },
+      "link": { "color": { "text": "var(--wp--preset--color--gold)" } },
+      "button": { "color": { "background": "var(--wp--preset--color--ember)", "text": "var(--wp--preset--color--charcoal)" } }
+    }
+  }
+}
