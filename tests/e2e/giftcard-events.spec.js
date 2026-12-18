@@ -1,6 +1,8 @@
 import { test, expect } from '@playwright/test';
+import { emptyCart } from './helpers.js';
 
 test('gift card checkout issues a demo code with no value and needs no pickup slot', async ({ page }) => {
+  await emptyCart(page);
   await page.goto('/gift-cards/');
   await page.locator('input[name="eo_gc_amount"][value="75"]').check({ force: true });
   await page.fill('#gc-recipient', 'Alex');

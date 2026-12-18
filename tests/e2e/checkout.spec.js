@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { addDishFromMenu } from './helpers.js';
+import { addDishFromMenu, emptyCart } from './helpers.js';
 
 async function fillBilling(page) {
   await page.fill('#billing_first_name', 'Robin');
@@ -10,6 +10,7 @@ async function fillBilling(page) {
 
 test.describe('Pickup checkout', () => {
   test('places a Pay at pickup order with no card fields', async ({ page }) => {
+    await emptyCart(page);
     const modal = await addDishFromMenu(page);
     await modal.locator('[data-add-submit]').click();
     await expect(page.locator('[data-cart-count]').first()).toHaveText('1');
@@ -26,6 +27,9 @@ test.describe('Pickup checkout', () => {
   });
 
   test('a full pickup slot is refused on the server', async ({ page, request }) => {
+    const probe = await request.get('/wp-json/eo/v1/test/pickup-slots');
+    test.skip(!probe.ok(), 'needs test mode (eo_test_mode=1), which only the local blueprint turns on');
+    await emptyCart(page);
     const modal = await addDishFromMenu(page);
     await modal.locator('[data-add-submit]').click();
     await expect(page.locator('[data-cart-count]').first()).toHaveText('1');

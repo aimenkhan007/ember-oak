@@ -28,8 +28,9 @@ test.describe('Reservations', () => {
     const time = data.slots.find((s) => s.available).time;
     await page.goto('/reservations/');
     const nonce = await page.locator('[data-res-form]').getAttribute('data-nonce');
+    const wpNonce = await page.locator('[data-res-form]').getAttribute('data-wp-nonce');
     const book = (name) => page.request.post('/wp-json/eo/v1/reservations', {
-      headers: { 'X-EO-Nonce': nonce },
+      headers: { 'X-EO-Nonce': nonce, 'X-WP-Nonce': wpNonce },
       data: { date, time, party: 8, name, email: 'g@example.test', phone: '555-0100' },
     });
     // Capacity is 40: fill 32 seats, leaving room for exactly one party of 8.

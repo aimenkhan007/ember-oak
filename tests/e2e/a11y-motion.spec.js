@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
-import { addDishFromMenu } from './helpers.js';
+import { addDishFromMenu, emptyCart } from './helpers.js';
 
 test.describe('Reduced motion', () => {
   test.use({ reducedMotion: 'reduce' });
@@ -45,6 +45,7 @@ test.describe('axe', () => {
   }
   test('/checkout/', async ({ page }) => {
     await page.emulateMedia({ reducedMotion: 'reduce' });
+    await emptyCart(page);
     const modal = await addDishFromMenu(page);
     await modal.locator('[data-add-submit]').click();
     await expect(page.locator('[data-cart-count]').first()).toHaveText('1');

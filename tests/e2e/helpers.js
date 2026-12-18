@@ -18,3 +18,14 @@ export async function addDishFromMenu(page, nameRe = /Margherita/i) {
   await expect(modal).toBeVisible();
   return modal;
 }
+
+/** Empty the cart (needed when sessions share a logged-in cart, e.g. the public blueprint's auto-login). */
+export async function emptyCart(page) {
+  for (let i = 0; i < 30; i++) {
+    await page.goto('/cart/');
+    const remove = page.locator('a.remove').first();
+    if (!(await remove.count())) return;
+    await remove.click();
+    await page.waitForLoadState('load');
+  }
+}

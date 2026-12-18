@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { addDishFromMenu } from './helpers.js';
+import { addDishFromMenu, emptyCart } from './helpers.js';
 
 test.describe('Menu', () => {
   test('course tabs and dietary filters narrow the list', async ({ page }) => {
@@ -54,6 +54,7 @@ test.describe('Menu', () => {
   });
 
   test('add a dish with modifiers to the cart', async ({ page }) => {
+    await emptyCart(page);
     const modal = await addDishFromMenu(page);
     const base = await modal.locator('[data-add-form]').getAttribute('data-base-price');
     const addon = modal.locator('input[name="eo_addons[]"]').first();

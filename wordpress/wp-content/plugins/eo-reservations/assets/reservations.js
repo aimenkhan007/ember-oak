@@ -21,6 +21,8 @@
 
   function initForm(form) {
     const rest = form.dataset.rest;
+    // Both nonces: WordPress drops cookie auth on REST calls without X-WP-Nonce, and the eo_reserve nonce
+    // was made for the logged-in user, so logged-in visitors would otherwise get a 403.
     const nonce = form.dataset.nonce;
     const date = qs(form, '[data-res-date]');
     const party = qs(form, '[data-res-party]');
@@ -101,7 +103,7 @@
       try {
         const res = await fetch(`${rest}reservations`, {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'X-EO-Nonce': nonce, Accept: 'application/json' },
+          headers: { 'Content-Type': 'application/json', 'X-EO-Nonce': nonce, 'X-WP-Nonce': form.dataset.wpNonce, Accept: 'application/json' },
           body: JSON.stringify(body),
         });
         const data = await res.json();
@@ -146,7 +148,7 @@
       if (!window.confirm('Cancel this reservation?')) return;
       const res = await fetch(`${box.dataset.rest}reservations/${box.dataset.token}/cancel`, {
         method: 'POST',
-        headers: { 'X-EO-Nonce': box.dataset.nonce, Accept: 'application/json' },
+        headers: { 'X-EO-Nonce': box.dataset.nonce, 'X-WP-Nonce': box.dataset.wpNonce, Accept: 'application/json' },
       });
       const data = await res.json();
       if (res.ok) {

@@ -67,7 +67,7 @@ add_shortcode(
 		ob_start();
 		?>
 		<form class="res-form" method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" data-res-form
-			data-rest="<?php echo esc_url( rest_url( 'eo/v1/' ) ); ?>" data-nonce="<?php echo esc_attr( wp_create_nonce( 'eo_reserve' ) ); ?>">
+			data-rest="<?php echo esc_url( rest_url( 'eo/v1/' ) ); ?>" data-nonce="<?php echo esc_attr( wp_create_nonce( 'eo_reserve' ) ); ?>" data-wp-nonce="<?php echo esc_attr( wp_create_nonce( 'wp_rest' ) ); ?>">
 			<input type="hidden" name="action" value="eo_reserve">
 			<input type="hidden" name="_eo_nonce" value="<?php echo esc_attr( wp_create_nonce( 'eo_reserve' ) ); ?>">
 
@@ -153,7 +153,7 @@ add_shortcode(
 		$future     = DateTimeImmutable::createFromFormat( 'Y-m-d H:i', $b['date'] . ' ' . $b['time'], wp_timezone() ) > eo_res_now();
 		$can_cancel = 'confirmed' === $b['status'] && $future;
 		?>
-		<div class="res-manage" data-res-manage data-rest="<?php echo esc_url( rest_url( 'eo/v1/' ) ); ?>" data-nonce="<?php echo esc_attr( wp_create_nonce( 'eo_reserve' ) ); ?>" data-token="<?php echo esc_attr( $b['token'] ); ?>">
+		<div class="res-manage" data-res-manage data-rest="<?php echo esc_url( rest_url( 'eo/v1/' ) ); ?>" data-nonce="<?php echo esc_attr( wp_create_nonce( 'eo_reserve' ) ); ?>" data-wp-nonce="<?php echo esc_attr( wp_create_nonce( 'wp_rest' ) ); ?>" data-token="<?php echo esc_attr( $b['token'] ); ?>">
 			<?php if ( $is_new && 'confirmed' === $b['status'] ) : ?>
 				<div class="res-confirm" tabindex="-1" data-res-confirm>
 					<p class="eyebrow"><?php esc_html_e( 'Booking confirmed', 'eo-reservations' ); ?></p>
