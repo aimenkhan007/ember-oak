@@ -1,0 +1,27 @@
+# secrets and local tooling
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+node_modules/
+vendor/
+*.log
+.DS_Store
+
+# source brief (kept locally, transcribed to docs/BUILD_GUIDE.md)
+*.pdf
+
+# media pipeline: originals and contact sheets stay local (originals can exceed 5 MB)
+assets/originals/
+assets/contact-sheets/
+assets/candidates.json
+
+# generated output
+static-export/
+test-results/
+playwright-report/
+.lighthouse/
+.phpunit.cache/
+.phpunit.result.cache
+playground/.cache/
+tools/

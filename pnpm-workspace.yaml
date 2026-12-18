@@ -1,0 +1,4 @@
+allowBuilds:
+  ffmpeg-static: true
+  sharp: true
+  fs-ext-extra-prebuilt: true

@@ -1,0 +1,44 @@
+{
+  "name": "ember-oak",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Ember & Oak: demo restaurant, fictional brand. WordPress custom theme, WooCommerce pickup ordering and a custom reservations plugin.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "vite build",
+    "lint": "eslint . && node scripts/php-lint.mjs",
+    "lint:js": "eslint .",
+    "lint:php": "node scripts/php-lint.mjs",
+    "test:php": "node scripts/phpunit.mjs",
+    "test:e2e": "playwright test",
+    "test": "pnpm test:php && pnpm test:e2e",
+    "serve": "node playground/serve.mjs",
+    "media:fetch": "node scripts/fetch-media.mjs",
+    "media:process": "node scripts/process-media.mjs",
+    "budget": "node scripts/js-budget.mjs",
+    "lighthouse": "node scripts/lighthouse.mjs",
+    "export:static": "node scripts/export-static.mjs"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1",
+    "lenis": "^1.3.31"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@eslint/js": "^10.0.1",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource/dm-serif-display": "^5.3.1",
+    "@playwright/test": "^1.66.0",
+    "@wp-playground/cli": "^3.1.71",
+    "eslint": "^10.17.0",
+    "ffmpeg-static": "^5.3.0",
+    "globals": "^17.15.0",
+    "lighthouse": "^13.9.0",
+    "sharp": "^0.35.6",
+    "vite": "^8.4.4"
+  }
+}
