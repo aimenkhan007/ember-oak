@@ -16,8 +16,10 @@ Demo restaurant, fictional brand. Independent demo inspired by restaurant and e-
 | Version | Where | State |
 | --- | --- | --- |
 | Local Playground | `pnpm serve` (theme and plugins mounted from the repo, `playground/blueprint.local.json`, test mode on) | All tests pass |
-| Public Playground | [`blueprint.json`](../blueprint.json), [open in Playground](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/aimenkhan007/ember-oak/main/blueprint.json) | **Pinned:** theme and both plugins from git tag `v1.0.0`; WooCommerce **11.4.1** from `downloads.wordpress.org/plugin/woocommerce.11.4.1.zip`. Verified with the Playground CLI; not opened at playground.wordpress.net (see section 9) |
+| Public Playground | [`blueprint.json`](../blueprint.json), [open in Playground](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/aimenkhan007/ember-oak/main/blueprint.json) | **Pinned:** theme and both plugins from git tag `v1.0.0`; WooCommerce **11.4.1** from `downloads.wordpress.org/plugin/woocommerce.11.4.1.zip`. Verified with the Playground CLI, and checked by hand in a real browser at playground.wordpress.net (see below) |
 | Static preview | GitHub Pages, <https://aimenkhan007.github.io/ember-oak/> (branch `gh-pages`) | 36 read-only pages. Menu filters and the dish modal work; ordering, booking, gift cards and enquiries link to the Playground version |
+
+**Browser check of the public link (2026-12-19, done by hand by the project owner, not automated):** the pinned blueprint opened at playground.wordpress.net, and the site loaded with WooCommerce and the menu. A dish was added to the cart and checked out with Pay at pickup, and a table was booked. No scores or timings were recorded for this check.
 
 **Redeploying Pages:**
 1. Run `pnpm serve`.
@@ -177,7 +179,6 @@ Summaries are in `docs/lighthouse/{pages-live,playground}/summary.json`. The ful
 
 ## 9. Not done or not verified
 
-- **Not opened at playground.wordpress.net in a real browser tab.** The pinned blueprint was verified only with the Playground CLI. In the browser, `git:directory` goes through Playground's CORS proxy, which was not tested. The WooCommerce ZIP's CORS header was checked.
 - Only Chromium was tested; no Firefox or Safari.
 - No manual screen-reader pass. Accessibility was checked with axe, Lighthouse, keyboard tests and the new alt and ampersand tests.
 - No MySQL host; everything ran on SQLite.
